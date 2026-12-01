@@ -1,0 +1,403 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-30T21:24:34.295Z",
+  "channel": {
+    "id": "UCzZ_rOdsEtw2VjsXdDBgnmg",
+    "name": "Wiil Team",
+    "url": "https://www.youtube.com/channel/UCzZ_rOdsEtw2VjsXdDBgnmg"
+  },
+  "videos": [
+    {
+      "id": "01-connect-ai-app",
+      "title": "How to Set Up WIIL With Claude, ChatGPT or Gemini",
+      "summary": "Connect Claude, ChatGPT or Gemini to WIIL's MCP server, then set up and run your business in plain language.",
+      "youtubeId": "hyE5AP6HOpE",
+      "url": "https://www.youtube.com/watch?v=hyE5AP6HOpE",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/hyE5AP6HOpE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/hyE5AP6HOpE/maxresdefault.jpg",
+      "durationSeconds": 84,
+      "language": "en",
+      "captions": true,
+      "playlist": "AI Apps",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLS-qjblSdUKQ",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/getting-started/ai-apps",
+      "consoleRoutes": [
+        "/connected-apps?tab=ai"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Intro"
+        },
+        {
+          "start": 13,
+          "title": "Connect Claude"
+        },
+        {
+          "start": 31,
+          "title": "Sign In and Approve"
+        },
+        {
+          "start": 51,
+          "title": "Ask in Plain Language"
+        },
+        {
+          "start": 61,
+          "title": "ChatGPT or Gemini"
+        },
+        {
+          "start": 71,
+          "title": "Manage Your Apps"
+        }
+      ],
+      "questions": [
+        "How do I connect Claude, ChatGPT or Gemini to WIIL?",
+        "Can I set up WIIL by talking to my AI app?",
+        "What is the WIIL MCP server address?",
+        "How do I approve or disconnect an AI app?"
+      ],
+      "publishedAt": "2026-11-30T19:32:20Z"
+    },
+    {
+      "id": "02-set-up-your-business",
+      "title": "How to Set Up Your Business on WIIL",
+      "summary": "The first time you sign in to the WIIL console, a short setup creates your business and its first AI assistant.",
+      "youtubeId": "clA9uudB5_k",
+      "url": "https://www.youtube.com/watch?v=clA9uudB5_k",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/clA9uudB5_k",
+      "thumbnailUrl": "https://i.ytimg.com/vi/clA9uudB5_k/maxresdefault.jpg",
+      "durationSeconds": 82,
+      "language": "en",
+      "captions": true,
+      "playlist": "Getting Started With WIIL",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLc667QudPEWw",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/getting-started/set-up-your-business",
+      "consoleRoutes": [
+        "/onboarding"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Intro"
+        },
+        {
+          "start": 10,
+          "title": "Sign In"
+        },
+        {
+          "start": 21,
+          "title": "Name Your Business"
+        },
+        {
+          "start": 32,
+          "title": "Add Your Location"
+        },
+        {
+          "start": 46,
+          "title": "Meet Your Assistant"
+        },
+        {
+          "start": 60,
+          "title": "Your Assistant Is Ready"
+        },
+        {
+          "start": 70,
+          "title": "Next Steps"
+        }
+      ],
+      "questions": [
+        "How do I set up my business on WIIL?",
+        "How do I sign up for WIIL?",
+        "How do I create my first assistant during setup?"
+      ],
+      "publishedAt": "2026-11-30T19:43:22Z"
+    },
+    {
+      "id": "03-create-your-assistant",
+      "title": "How to Create Your WIIL Assistant and Go Live",
+      "summary": "Create a Phone, Website or Social Media assistant on the New Agent screen, go live and try it before your customers do.",
+      "youtubeId": "JvZHLHxS0nM",
+      "url": "https://www.youtube.com/watch?v=JvZHLHxS0nM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/JvZHLHxS0nM",
+      "thumbnailUrl": "https://i.ytimg.com/vi/JvZHLHxS0nM/maxresdefault.jpg",
+      "durationSeconds": 91,
+      "language": "en",
+      "captions": true,
+      "playlist": "Getting Started With WIIL",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLc667QudPEWw",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/assistants/assistant-setup-guide",
+      "consoleRoutes": [
+        "/assistant-setup",
+        "/agent-configurations"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Intro"
+        },
+        {
+          "start": 16,
+          "title": "Type and Services"
+        },
+        {
+          "start": 31,
+          "title": "Language, Role and Website"
+        },
+        {
+          "start": 55,
+          "title": "Go Live"
+        },
+        {
+          "start": 72,
+          "title": "Try It"
+        }
+      ],
+      "questions": [
+        "How do I create an assistant?",
+        "How do I put my assistant live on my website?",
+        "How do I test my assistant before customers use it?"
+      ],
+      "publishedAt": "2026-11-30T19:42:28Z"
+    },
+    {
+      "id": "04-build-your-catalog",
+      "title": "How to Build Your Catalog With Ask Wiil",
+      "summary": "Build mode in Ask Wiil turns a photo, file or link into catalog drafts in one go, and nothing is saved until you select Save all.",
+      "youtubeId": "ZJTOjF1y87w",
+      "url": "https://www.youtube.com/watch?v=ZJTOjF1y87w",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/ZJTOjF1y87w",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ZJTOjF1y87w/maxresdefault.jpg",
+      "durationSeconds": 74,
+      "language": "en",
+      "captions": true,
+      "playlist": "Catalogs and Ask Wiil",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLYraapZDJgeA",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/getting-started/ask-wiil#build-a-catalog-with-ask-wiil",
+      "consoleRoutes": [
+        "/platform_services/menus-catalog"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Chat And Build"
+        },
+        {
+          "start": 19,
+          "title": "Start A Build"
+        },
+        {
+          "start": 37,
+          "title": "Check Your Drafts"
+        },
+        {
+          "start": 54,
+          "title": "Save Your Menu"
+        }
+      ],
+      "questions": [
+        "How do I build my menu from a photo?",
+        "What is Build mode in Ask Wiil?",
+        "How do I review and save catalog drafts?"
+      ],
+      "publishedAt": "2026-11-30T19:42:46Z"
+    },
+    {
+      "id": "05-take-over-a-conversation",
+      "title": "How to Take Over a Conversation From Your WIIL Assistant",
+      "summary": "When a customer asks for a person, the chat waits for you under Your handovers on the Handovers tab.",
+      "youtubeId": "VvMFQEuAsOM",
+      "url": "https://www.youtube.com/watch?v=VvMFQEuAsOM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/VvMFQEuAsOM",
+      "thumbnailUrl": "https://i.ytimg.com/vi/VvMFQEuAsOM/maxresdefault.jpg",
+      "durationSeconds": 80,
+      "language": "en",
+      "captions": true,
+      "playlist": "Conversations",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLFt5rV2RQ4zU",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/conversations/handovers",
+      "consoleRoutes": [
+        "/channel-conversations/handovers",
+        "/ops/inbox"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Intro"
+        },
+        {
+          "start": 12,
+          "title": "How It Reaches You"
+        },
+        {
+          "start": 24,
+          "title": "Review the Request"
+        },
+        {
+          "start": 42,
+          "title": "Accept and Reply"
+        },
+        {
+          "start": 58,
+          "title": "Finish the Handover"
+        }
+      ],
+      "questions": [
+        "How do I take over a chat from my assistant?",
+        "How do I reply to a customer who asked for a person?",
+        "How do I end a handover?"
+      ],
+      "publishedAt": "2026-11-30T21:21:18Z"
+    },
+    {
+      "id": "06-create-a-handover-rule",
+      "title": "How to Create a Handover Rule in WIIL",
+      "summary": "A handover rule tells your WIIL assistants when to pass a chat to a person, and who gets it.",
+      "youtubeId": "RXNtpbw_vVk",
+      "url": "https://www.youtube.com/watch?v=RXNtpbw_vVk",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/RXNtpbw_vVk",
+      "thumbnailUrl": "https://i.ytimg.com/vi/RXNtpbw_vVk/maxresdefault.jpg",
+      "durationSeconds": 82,
+      "language": "en",
+      "captions": true,
+      "playlist": "Conversations",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLFt5rV2RQ4zU",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/assistants/handover-rules",
+      "consoleRoutes": [
+        "/escalations/policy"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Intro"
+        },
+        {
+          "start": 12,
+          "title": "Say When"
+        },
+        {
+          "start": 35,
+          "title": "Who And Used By"
+        },
+        {
+          "start": 52,
+          "title": "Create And Check"
+        },
+        {
+          "start": 65,
+          "title": "Next Steps"
+        }
+      ],
+      "questions": [
+        "How do I choose when my assistant hands a chat to a person?",
+        "How do I send handovers to a team member?",
+        "Why is my handover rule not doing anything?"
+      ],
+      "publishedAt": "2026-11-30T21:21:30Z"
+    },
+    {
+      "id": "07-add-a-customer-form",
+      "title": "How to Add a Customer Form in WIIL",
+      "summary": "Add a customer form so your WIIL agent asks the right questions.",
+      "youtubeId": "OQbSlSAIeyM",
+      "url": "https://www.youtube.com/watch?v=OQbSlSAIeyM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/OQbSlSAIeyM",
+      "thumbnailUrl": "https://i.ytimg.com/vi/OQbSlSAIeyM/maxresdefault.jpg",
+      "durationSeconds": 90,
+      "language": "en",
+      "captions": true,
+      "playlist": "Contacts and Customers",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLQf-lpsfoM5Q",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/contacts/customer-forms",
+      "consoleRoutes": [
+        "/business/customer-management"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Intro"
+        },
+        {
+          "start": 10,
+          "title": "Add The Form"
+        },
+        {
+          "start": 21,
+          "title": "Check The Questions"
+        },
+        {
+          "start": 33,
+          "title": "Make Fittings Wait"
+        },
+        {
+          "start": 51,
+          "title": "Link The Service"
+        },
+        {
+          "start": 65,
+          "title": "Where Answers Show"
+        },
+        {
+          "start": 75,
+          "title": "Any Business"
+        }
+      ],
+      "questions": [
+        "How do I make my agent ask customers questions?",
+        "How do I collect measurements or other details before a booking?",
+        "How do I make a booking wait until a form is filled in?"
+      ],
+      "publishedAt": "2026-11-30T21:21:47Z"
+    },
+    {
+      "id": "08-take-a-payment",
+      "title": "How to Take a Payment in WIIL Operations Mode",
+      "summary": "Take a payment at the counter in WIIL's Operations Mode.",
+      "youtubeId": "G1W4Oswm3Eg",
+      "url": "https://www.youtube.com/watch?v=G1W4Oswm3Eg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/G1W4Oswm3Eg",
+      "thumbnailUrl": "https://i.ytimg.com/vi/G1W4Oswm3Eg/maxresdefault.jpg",
+      "durationSeconds": 80,
+      "language": "en",
+      "captions": true,
+      "playlist": "Orders and Payments",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLAeuOzZlv7Nk",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/settings/payments#take-payment",
+      "consoleRoutes": [
+        "/ops",
+        "/ops/payments"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Intro"
+        },
+        {
+          "start": 10,
+          "title": "Open Operations Mode"
+        },
+        {
+          "start": 24,
+          "title": "Take Payment"
+        },
+        {
+          "start": 40,
+          "title": "Take Cash"
+        },
+        {
+          "start": 53,
+          "title": "Terminal or Payment Link"
+        },
+        {
+          "start": 67,
+          "title": "Refunds"
+        }
+      ],
+      "questions": [
+        "How do I take a cash payment?",
+        "How do I take a payment on my Square Terminal?",
+        "How do I send a payment link or give a refund?"
+      ],
+      "publishedAt": "2026-11-30T21:22:03Z"
+    }
+  ]
+}
