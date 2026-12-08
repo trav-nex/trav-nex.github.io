@@ -13,7 +13,7 @@ Ask Wiil reads it to send merchants to the right page and section for what they 
 - A "Video:" line under a page is a short WIIL tutorial on YouTube for that page. Offer it when a merchant would rather watch than read, alongside the page link.
 - Full list of WIIL tutorial videos, with chapter links for each step → https://docs.wiil.io/help-videos.md
 - For plan names, prices and limits, link only to https://www.wiil.io/pricing (it opens outside the docs). Never quote prices yourself.
-- Last updated: 2026-11-30.
+- Last updated: 2026-12-07.
 
 ## Quick Index
 
@@ -26,6 +26,55 @@ Ask Wiil reads it to send merchants to the right page and section for what they 
 - Watch how to create a handover rule (video) → https://www.youtube.com/watch?v=RXNtpbw_vVk
 - Watch how to add a customer form (video) → https://www.youtube.com/watch?v=OQbSlSAIeyM
 - Watch how to take a payment in Operations Mode (video) → https://www.youtube.com/watch?v=G1W4Oswm3Eg
+- Watch how to claim my WIIL website address (video) → https://www.youtube.com/watch?v=x3WaHPyV-T0
+- Watch how to upload my website (video) → https://www.youtube.com/watch?v=cYMD0V0OpyA
+- Watch how to connect my own domain (video) → https://www.youtube.com/watch?v=4CtYyHZJW4I
+- Watch how to put my catalog online (video) → https://www.youtube.com/watch?v=CgrH_t87zns
+- Watch how to add my menu (video) → https://www.youtube.com/watch?v=ody2yk2wR8o
+- Watch how to add my products (video) → https://www.youtube.com/watch?v=X9SEuYazR-c
+- Watch how to add my services and timetable (video) → https://www.youtube.com/watch?v=7aC3zTcF1UI
+- Watch how to create a membership plan (video) → https://www.youtube.com/watch?v=d20zPPWixBU
+- Watch how to add my rooms (video) → https://www.youtube.com/watch?v=eMR9n0hey3k
+- Watch how to add a rental (video) → https://www.youtube.com/watch?v=L7IMnpi_qd4
+- Watch how to add a property listing (video) → https://www.youtube.com/watch?v=xFVumIvp9sc
+- Watch how to handle property inquiries (video) → https://www.youtube.com/watch?v=UZgWJ5SYNCY
+- Watch how to make combos and set location prices (video) → https://www.youtube.com/watch?v=e8RBPXMtcLo
+- Watch how to get a phone number for my assistant (video) → https://www.youtube.com/watch?v=MyRK3viLTmQ
+- Watch how to add chat to my website and social apps (video) → https://www.youtube.com/watch?v=iC9ktnrTfDU
+- Watch how to invite my team (video) → https://www.youtube.com/watch?v=sSBTkUzDo7c
+- Watch a tour of the console (video) → https://www.youtube.com/watch?v=fPGwinvOzuw
+- Watch how to handle kitchen orders (video) → https://www.youtube.com/watch?v=aQMcZJ4wKv8
+- Watch how to handle shop orders and shipping (video) → https://www.youtube.com/watch?v=EVQmRLCs6og
+- Watch how to manage appointments (video) → https://www.youtube.com/watch?v=Yp4OxPuKK14
+- Watch how to manage table reservations (video) → https://www.youtube.com/watch?v=PWQMIRjgrcE
+- Watch how to manage room bookings (video) → https://www.youtube.com/watch?v=_aQUkaLC3qI
+- Watch how to manage rental bookings (video) → https://www.youtube.com/watch?v=8L0GYRwdOxU
+- Watch how to write message templates (video) → https://www.youtube.com/watch?v=RzWtKSXo7c8
+- Watch how to create a text or email campaign (video) → https://www.youtube.com/watch?v=DTcz313ECRQ
+- Watch how to create a call campaign (video) → https://www.youtube.com/watch?v=iYALODisWu0
+- Watch how to run and manage campaigns (video) → https://www.youtube.com/watch?v=BpdyhxnAbOI
+- Watch how to use Operations Mode (video) → https://www.youtube.com/watch?v=gd6NEwGzqIg
+- Watch how to use staff views (video) → https://www.youtube.com/watch?v=aXt1tb0h7mA
+- Watch how to add and find contacts (video) → https://www.youtube.com/watch?v=5B-MhH4HWHw
+- Watch how to organize contact groups (video) → https://www.youtube.com/watch?v=2Pja8jg5j6g
+- Watch how to manage billing and credits (video) → https://www.youtube.com/watch?v=UkPBGCF3i5g
+- Watch how to set up taxes (video) → https://www.youtube.com/watch?v=QUT9kty3IpM
+- Watch how to create discounts (video) → https://www.youtube.com/watch?v=jf16gTMstvU
+- Watch how to connect my business apps (video) → https://www.youtube.com/watch?v=mVY2CAq4cmM
+- Watch how to set up notifications and account security (video) → https://www.youtube.com/watch?v=Wf47rSG5Lss
+- Watch how to set up my restaurant (video) → https://www.youtube.com/watch?v=d1OjA6L4x1Y
+- Watch how to set up my store (video) → https://www.youtube.com/watch?v=lc99j9wymQs
+- Watch how to set up my salon or spa (video) → https://www.youtube.com/watch?v=NlLhEzXkea4
+- Watch how to set up my gym or studio (video) → https://www.youtube.com/watch?v=tXS18RaLw0k
+- Watch how to set up my hotel (video) → https://www.youtube.com/watch?v=jnDy27syEy0
+- Watch how to set up my rental business (video) → https://www.youtube.com/watch?v=g_UQ-EdWFjM
+- Watch how to set up my real estate business (video) → https://www.youtube.com/watch?v=xAFEPqpIRP4
+- Watch how to set up my tables (video) → https://www.youtube.com/watch?v=YcYd-SqVwZY
+- Watch how to seat a table (video) → https://www.youtube.com/watch?v=MPGeoDeVWV4
+- Watch how to work a table tab (video) → https://www.youtube.com/watch?v=XtyhJpo1y6w
+- Watch how to let guests order from their table (video) → https://www.youtube.com/watch?v=0dBSWQpcjzo
+- Watch how to set up my clinic or practice (video) → https://www.youtube.com/watch?v=apFhK_pYuyw
+- Watch how to set up classes and workshops (video) → https://www.youtube.com/watch?v=GvlY6o34xps
 - All WIIL tutorial videos → https://www.youtube.com/channel/UCzZ_rOdsEtw2VjsXdDBgnmg
 - Which setup guide fits my business? → https://docs.wiil.io/docs/user-guide/setup-guides/choose-a-guide
 - How do I set up my restaurant on WIIL? → https://docs.wiil.io/docs/user-guide/setup-guides/restaurant#your-setup-checklist
@@ -183,7 +232,7 @@ Ask Wiil reads it to send merchants to the right page and section for what they 
 - Why is Add Member greyed out? → https://docs.wiil.io/docs/user-guide/catalogs/memberships#add-a-member
 - Freeze, cancel or mark a membership as paid → https://docs.wiil.io/docs/user-guide/catalogs/memberships#freeze-cancel-or-mark-as-paid
 - Check members in with a QR pass → https://docs.wiil.io/docs/user-guide/catalogs/memberships#check-members-in
-- Put my menu, products or services online as a web page, or what does Go Online do? → https://docs.wiil.io/docs/user-guide/catalogs/catalog-web-pages#open-the-website-editor
+- Put my menu, products, services, places, rooms or rentals online as a web page, or what does Go Online do? → https://docs.wiil.io/docs/user-guide/catalogs/catalog-web-pages#open-the-website-editor
 - Why is Edit Website greyed out? → https://docs.wiil.io/docs/user-guide/catalogs/catalog-web-pages#open-the-website-editor
 - Take my catalog web page offline → https://docs.wiil.io/docs/user-guide/catalogs/catalog-web-pages#take-your-website-offline
 - Find a contact → https://docs.wiil.io/docs/user-guide/contacts#find-a-contact
@@ -220,7 +269,7 @@ Ask Wiil reads it to send merchants to the right page and section for what they 
 - Send an order to a customer's address → https://docs.wiil.io/docs/user-guide/orders/shop-orders#deliver-an-order
 - Find an older shop order → https://docs.wiil.io/docs/user-guide/orders/shop-orders#all-orders
 - Refund a shop order → https://docs.wiil.io/docs/user-guide/orders/shop-orders#an-orders-details
-- Move a food order to preparing or ready → https://docs.wiil.io/docs/user-guide/orders/kitchen-orders#move-an-order-forward
+- Move a food order to in progress or ready → https://docs.wiil.io/docs/user-guide/orders/kitchen-orders#move-an-order-forward
 - Take a takeout or eat-in order at the counter → https://docs.wiil.io/docs/user-guide/orders/kitchen-orders#take-an-order-at-the-counter
 - Seat a table and open its tab → https://docs.wiil.io/docs/user-guide/orders/kitchen-orders#seat-a-table
 - Send a table's order to the kitchen in rounds → https://docs.wiil.io/docs/user-guide/orders/kitchen-orders#work-a-table-tab
@@ -245,7 +294,9 @@ Ask Wiil reads it to send merchants to the right page and section for what they 
 - Get an email when my balance is low → https://docs.wiil.io/docs/user-guide/settings/billing-and-credits#low-balance-alerts
 - Upgrade or change my plan → https://docs.wiil.io/docs/user-guide/settings/billing-and-credits#plans
 - See what used my credits → https://docs.wiil.io/docs/user-guide/settings/billing-and-credits#usage
-- Get notifications by email, SMS, phone call or webhook → https://docs.wiil.io/docs/user-guide/settings/notifications-and-security#create-a-notification-setting
+- Get notifications by email, SMS or phone call → https://docs.wiil.io/docs/user-guide/settings/notifications-and-security#create-a-notification-setting
+- Send events to my own system with a webhook → https://docs.wiil.io/docs/developer/guides/webhooks#set-up-a-webhook
+- Which events does WIIL send to webhooks? → https://docs.wiil.io/docs/developer/guides/webhooks#events
 - Turn on two-step verification → https://docs.wiil.io/docs/user-guide/settings/notifications-and-security#set-up-an-authenticator-app
 - Use a recovery code instead of my authenticator → https://docs.wiil.io/docs/user-guide/settings/notifications-and-security#verify-its-you
 - Replace my recovery codes → https://docs.wiil.io/docs/user-guide/settings/notifications-and-security#replace-your-recovery-codes
@@ -363,6 +414,7 @@ Example questions:
 ## Console Tour
 
 URL: https://docs.wiil.io/docs/user-guide/getting-started/console-tour
+Video: https://www.youtube.com/watch?v=fPGwinvOzuw (A Tour of the WIIL Console, about 70 s)
 In the console: The sidebar, the header (business switcher and **Ask Wiil**), **Home**, and the account menu under your name at the foot of the sidebar.
 Use when: The merchant wants to know where something is in the console or what Home, the sidebar or the account menu shows.
 Sections:
@@ -502,6 +554,7 @@ Example questions:
 ## Phone Numbers
 
 URL: https://docs.wiil.io/docs/user-guide/channels/phone-numbers
+Video: https://www.youtube.com/watch?v=MyRK3viLTmQ (How to Get a Phone Number for Your Assistant in WIIL, about 75 s)
 In the console: **Your AI** → **Channels** → **Phones** tab.
 Use when: The merchant wants to buy a phone number, add a number they already have, see which agent answers a number, rename it or release it.
 Sections:
@@ -521,6 +574,7 @@ Example questions:
 ## Website and Social Apps
 
 URL: https://docs.wiil.io/docs/user-guide/channels/website-and-social-apps
+Video: https://www.youtube.com/watch?v=iC9ktnrTfDU (How to Add Chat to Your Website and Social Apps in WIIL, about 85 s)
 In the console: **Your AI** → **Channels** → **Website**, **Meta** or **Telegram** tab.
 Use when: The merchant wants to see or edit their website channels, connect Messenger, WhatsApp or Instagram through Meta and choose the agent that answers, or connect a Telegram bot.
 Sections:
@@ -543,6 +597,7 @@ Example questions:
 ## Products
 
 URL: https://docs.wiil.io/docs/user-guide/catalogs/products
+Video: https://www.youtube.com/watch?v=X9SEuYazR-c (How to Add Your Products to WIIL, about 85 s)
 In the console: **Products** in the sidebar (shows when **Things you sell** is on in **My Services**), with the **Products** and **Product Sets** tabs.
 Use when: The merchant wants to add or change products, categories, prices, versions, stock, product sets or product order settings.
 Sections:
@@ -570,6 +625,8 @@ Example questions:
 ## Menu
 
 URL: https://docs.wiil.io/docs/user-guide/catalogs/menu
+Video: https://www.youtube.com/watch?v=ody2yk2wR8o (How to Add Your Menu to WIIL, about 85 s)
+Video: https://www.youtube.com/watch?v=e8RBPXMtcLo (How to Make Combos and Set Location Prices in WIIL, about 85 s)
 In the console: **Menu** in the sidebar (reads **Restaurant** when **Table Reservations** is also on), turned on with **Food orders** in **My Services**; tabs **Menu**, **Menu sets**, **Modifiers**, **Tables** and **In-Dining**.
 Use when: The merchant wants to build or change their menu: categories, menu items, sizes, add-ons, when items can be ordered, or combos.
 Sections:
@@ -596,6 +653,7 @@ Example questions:
 ## Services
 
 URL: https://docs.wiil.io/docs/user-guide/catalogs/services
+Video: https://www.youtube.com/watch?v=7aC3zTcF1UI (How to Add Your Services and Timetable in WIIL, about 100 s)
 In the console: **Your Business** → **Services** (comes with **Visits & appointments** in **My Services**), with the **Services**, **Service providers** and **Timetable** tabs.
 Use when: The merchant wants to add or change bookable services, their price, length and booking rules, the providers customers book, or the business booking settings.
 Sections:
@@ -624,6 +682,8 @@ Example questions:
 ## Rooms and Rentals
 
 URL: https://docs.wiil.io/docs/user-guide/catalogs/rooms-and-rentals
+Video: https://www.youtube.com/watch?v=eMR9n0hey3k (How to Add Your Rooms to WIIL, about 85 s)
+Video: https://www.youtube.com/watch?v=L7IMnpi_qd4 (How to Add a Rental in WIIL, about 75 s)
 In the console: **Rooms** in the sidebar (with **Room stays** on in **My Services**) or **Rentals** (with **Rentals** on there).
 Use when: The merchant wants to set up room types and their rooms, rentals and their items, prices and rules, or room and rental booking settings.
 Sections:
@@ -644,6 +704,8 @@ Example questions:
 ## Properties
 
 URL: https://docs.wiil.io/docs/user-guide/catalogs/properties
+Video: https://www.youtube.com/watch?v=xFVumIvp9sc (How to Add a Property Listing in WIIL, about 85 s)
+Video: https://www.youtube.com/watch?v=UZgWJ5SYNCY (How to Handle Property Inquiries in WIIL, about 85 s)
 In the console: **Your Business** → **Your Places** and **Who's Interested** (turn on **Places to buy or lease** in **My Services**).
 Use when: The merchant wants to list homes, offices or land they sell or lease, or follow up the inquiries and viewings for them.
 Sections:
@@ -652,7 +714,7 @@ Sections:
 - [Add Categories and Addresses](https://docs.wiil.io/docs/user-guide/catalogs/properties#add-categories-and-addresses): every place needs a category and an address.
 - [Add a Category](https://docs.wiil.io/docs/user-guide/catalogs/properties#add-a-category): **Category Name**, **Property Type** (**Residential**, **Commercial**, **Land**) and **Position in list**; which categories can't be deleted.
 - [Add an Address](https://docs.wiil.io/docs/user-guide/catalogs/properties#add-an-address): street, unit, state and city, optional postal code and map pin, and **Verified**.
-- [Add a Place](https://docs.wiil.io/docs/user-guide/catalogs/properties#add-a-place): **More** → **Add Property**, **About & Photos** (title, category, address, up to 8 photos) and **Create property**.
+- [Add a Place](https://docs.wiil.io/docs/user-guide/catalogs/properties#add-a-place): **More** → **Add Property**, **About & Photos** (title, category, address, up to 8 photos) and **Create Property**.
 - [The Other Sections](https://docs.wiil.io/docs/user-guide/catalogs/properties#the-other-sections): **Property Details**, **Size & Layout**, **Features**, **Tour & Video** and **Availability & Options**.
 - [Set the Listing and Price](https://docs.wiil.io/docs/user-guide/catalogs/properties#set-the-listing-and-price): **Listing Type** (**Sale**, **Rent**, **Both**), **Status**, rental and sale prices, **MLS number**, **Ready to publish**, and setting your currency first.
 - [Let WIIL Fill It In](https://docs.wiil.io/docs/user-guide/catalogs/properties#let-wiil-fill-it-in): **Describe It**, **Apply to form**, and starting from **Templates**.
@@ -671,6 +733,7 @@ Example questions:
 ## Memberships
 
 URL: https://docs.wiil.io/docs/user-guide/catalogs/memberships
+Video: https://www.youtube.com/watch?v=d20zPPWixBU (How to Create a Membership Plan in WIIL, about 90 s)
 In the console: **Plans** and **Memberships** in the sidebar (turn on **Memberships** in **My Services**); **Memberships** has the **Members**, **Requests** and **Check-In** tabs.
 Use when: The merchant wants to create or change membership plans, finish membership setup, add members, or freeze, cancel, mark as paid or check in memberships.
 Sections:
@@ -698,6 +761,7 @@ Example questions:
 ## Put Your Catalog Online
 
 URL: https://docs.wiil.io/docs/user-guide/catalogs/catalog-web-pages
+Video: https://www.youtube.com/watch?v=CgrH_t87zns (How to Put Your WIIL Catalog Online, about 75 s)
 In the console: **Go Online** on the bar that says **Menu updates are not live on your website** (or **Product updates…**, **Service updates…**), or **More** → **Edit Website** on the **Menu**, **Products** and **Services** pages; it opens the **Your Website** editor.
 Use when: The merchant wants to put their menu, products or services online as a WIIL web page, change how that page looks, choose what its chat helper reads, take it offline, or hide the Go Online prompts.
 Sections:
@@ -722,6 +786,8 @@ Example questions:
 ## Manage Contacts
 
 URL: https://docs.wiil.io/docs/user-guide/contacts
+Video: https://www.youtube.com/watch?v=5B-MhH4HWHw (How to Add and Find Contacts in WIIL, about 85 s)
+Video: https://www.youtube.com/watch?v=2Pja8jg5j6g (How to Organize Contact Groups in WIIL, about 80 s)
 In the console: **Contacts** at the top of the sidebar, under **Home** → **Contacts** tab.
 Use when: The merchant wants to find, add, edit or delete contacts, add a child with a guardian, see a contact's profile, orders, appointments, account, details or agreements, or set up contact groups.
 Sections:
@@ -776,6 +842,7 @@ Example questions:
 ## Appointments
 
 URL: https://docs.wiil.io/docs/user-guide/bookings/appointments
+Video: https://www.youtube.com/watch?v=Yp4OxPuKK14 (How to Manage Appointments in WIIL, about 85 s)
 In the console: **Your Business** → **Appointments** (**Class bookings** or **Lesson bookings** for some business types); pending ones from **Home** → **Needs you** → **Review**.
 Use when: The merchant wants to see, book, confirm, complete, cancel or reschedule appointments, take payment for one, or connect their own calendar.
 Sections:
@@ -802,6 +869,8 @@ Example questions:
 ## Table Reservations
 
 URL: https://docs.wiil.io/docs/user-guide/bookings/table-reservations
+Video: https://www.youtube.com/watch?v=PWQMIRjgrcE (How to Manage Table Reservations in WIIL, about 85 s)
+Video: https://www.youtube.com/watch?v=YcYd-SqVwZY (How to Set Up Your Tables in WIIL, about 85 s)
 In the console: **Table Reservations** in the sidebar (**Bookings** and **Host** tabs); tables and reservation settings on the **Tables** tab of the **Restaurant**, **Menu** or **Tables** page.
 Use when: The merchant wants to take, confirm or cancel table bookings, seat booked parties and walk-ins, manage no-shows and the waitlist, or set up their tables and reservation settings.
 Sections:
@@ -812,11 +881,11 @@ Sections:
 - [Booking Details](https://docs.wiil.io/docs/user-guide/bookings/table-reservations#booking-details): the guest, party size, time, **Reservation length**, **Table area**, requests and notes, and **Edit**.
 - [Take a New Booking](https://docs.wiil.io/docs/user-guide/bookings/table-reservations#take-a-new-booking): **+ New booking** with party size, date, time and guest; saved as **Pending**; the table is assigned at seating; the waitlist option; editing a booking.
 - [Seat Guests on the Host Tab](https://docs.wiil.io/docs/user-guide/bookings/table-reservations#seat-guests-on-the-host-tab): today's arrivals, the waitlist and the floor; a floor plan is needed.
-- [Seat a Booked Party](https://docs.wiil.io/docs/user-guide/bookings/table-reservations#seat-a-booked-party): **Mark arrived**, **Seat**, picking tables and confirming; a table tab opens.
+- [Seat a Booked Party](https://docs.wiil.io/docs/user-guide/bookings/table-reservations#seat-a-booked-party): **Mark Arrived**, **Seat**, picking tables and confirming; a table tab opens.
 - [Join Tables for a Bigger Party](https://docs.wiil.io/docs/user-guide/bookings/table-reservations#join-tables-for-a-bigger-party): pick tables that can join until there are enough seats.
-- [Seat a Walk-In](https://docs.wiil.io/docs/user-guide/bookings/table-reservations#seat-a-walk-in): **+ Walk-in**, party size, **Choose tables** or **Add to waitlist**.
-- [No-Shows and the Waitlist](https://docs.wiil.io/docs/user-guide/bookings/table-reservations#no-shows-and-the-waitlist): **Mark no-show**, **Remove from waitlist**, and turning the waitlist on.
-- [Table Cards](https://docs.wiil.io/docs/user-guide/bookings/table-reservations#table-cards): what **Free**, **Held**, **Seated** and **Out of service** tables show; **Take out of service** and **Restore table**.
+- [Seat a Walk-In](https://docs.wiil.io/docs/user-guide/bookings/table-reservations#seat-a-walk-in): **+ Walk-In**, party size, **Choose Tables** or **Add To Waitlist**.
+- [No-Shows and the Waitlist](https://docs.wiil.io/docs/user-guide/bookings/table-reservations#no-shows-and-the-waitlist): **Mark No-Show**, **Remove From Waitlist**, and turning the waitlist on.
+- [Table Cards](https://docs.wiil.io/docs/user-guide/bookings/table-reservations#table-cards): what **Free**, **Held**, **Seated** and **Out Of Service** tables show; **Take Out Of Service** and **Restore Table**.
 - [Set Up Your Tables](https://docs.wiil.io/docs/user-guide/bookings/table-reservations#set-up-your-tables): **Set up dining tables** with areas and table counts, **Save tables**, and the optional map.
 - [Reservation Settings](https://docs.wiil.io/docs/user-guide/bookings/table-reservations#reservation-settings): **How tables are assigned**, **Online table bookings**, **Book ahead**, **Reservation length**, **Hold before arrival**, **Enable waitlist**, **Booking limits**, and the starting values.
 Example questions:
@@ -829,6 +898,8 @@ Example questions:
 ## Room and Rental Bookings
 
 URL: https://docs.wiil.io/docs/user-guide/bookings/room-and-rental-bookings
+Video: https://www.youtube.com/watch?v=_aQUkaLC3qI (How to Manage Room Bookings in WIIL, about 85 s)
+Video: https://www.youtube.com/watch?v=8L0GYRwdOxU (How to Manage Rental Bookings in WIIL, about 75 s)
 In the console: **Room Bookings** and **Rental Bookings** in the sidebar, each after its catalog (**Rooms**, **Rentals**).
 Use when: The merchant wants to run the day's room stays and rentals: confirm stays, check guests in and out, mark rentals picked up and returned, or book and cancel them.
 Sections:
@@ -848,6 +919,7 @@ Example questions:
 ## Shop Orders
 
 URL: https://docs.wiil.io/docs/user-guide/orders/shop-orders
+Video: https://www.youtube.com/watch?v=EVQmRLCs6og (How to Handle Shop Orders and Shipping in WIIL, about 70 s)
 In the console: **Orders** in the sidebar, right after **Products** (page **Shop Orders**), with the **Live Orders**, **Take Order** and **All Orders** tabs.
 Use when: The merchant wants to follow, take, find, edit, cancel or refund product orders, including delivery and payment.
 Sections:
@@ -872,6 +944,9 @@ Example questions:
 ## Kitchen Orders
 
 URL: https://docs.wiil.io/docs/user-guide/orders/kitchen-orders
+Video: https://www.youtube.com/watch?v=aQMcZJ4wKv8 (How to Handle Kitchen Orders in WIIL, about 80 s)
+Video: https://www.youtube.com/watch?v=MPGeoDeVWV4 (How to Seat a Table in WIIL, about 80 s)
+Video: https://www.youtube.com/watch?v=XtyhJpo1y6w (How to Work a Table Tab in WIIL, about 85 s)
 In the console: **Kitchen** in the sidebar (**Orders & Seating** when **Table Reservations** is also on), with the **Live Orders**, **Counter**, **All Orders** and **Tables** tabs.
 Use when: The merchant wants to run food orders: the kitchen board, Counter tickets for takeout and eat-in, seating tables and running table tabs, or finding and editing orders.
 Sections:
@@ -918,6 +993,7 @@ Example questions:
 ## Team
 
 URL: https://docs.wiil.io/docs/user-guide/settings/team
+Video: https://www.youtube.com/watch?v=sSBTkUzDo7c (How to Invite Your Team in WIIL, about 80 s)
 In the console: **Business Settings** → **Organization** → **Team** (owners and admins only), with the **Members** and **Invites** tabs.
 Use when: The merchant wants to invite people, manage invitations, edit members' roles and access, transfer ownership or close the account.
 Sections:
@@ -938,6 +1014,7 @@ Example questions:
 ## Billing and Credits
 
 URL: https://docs.wiil.io/docs/user-guide/settings/billing-and-credits
+Video: https://www.youtube.com/watch?v=UkPBGCF3i5g (How to Manage Billing and Credits in WIIL, about 80 s)
 In the console: The account menu → **Balance** (**Add Credits**), or **Manage** → **Billing** (**Overview**, **Buy Credits**, **Payments**, **Usage**, **Plan**).
 Use when: The merchant wants to check their credit balance, buy credits, set up Auto Top-Up or Low Balance Alerts, see payment methods, or check their plan, payments and usage.
 Sections:
@@ -960,12 +1037,13 @@ Example questions:
 ## Notifications and Account Security
 
 URL: https://docs.wiil.io/docs/user-guide/settings/notifications-and-security
+Video: https://www.youtube.com/watch?v=Wf47rSG5Lss (How to Set Up Notifications and Account Security in WIIL, about 85 s)
 In the console: The account menu (your name at the foot of the sidebar) → **Notifications** (**Notification Settings**) and **Account Security**.
 Use when: The merchant wants to create or manage notification settings, set up two-step verification with an authenticator app, manage recovery codes, or check the chats connected to their account.
 Sections:
 - [Notification Settings](https://docs.wiil.io/docs/user-guide/settings/notifications-and-security#notification-settings): open **Notifications**; each setting's **Type**, **Channel**, **Status** and **Created** date.
-- [Create a Notification Setting](https://docs.wiil.io/docs/user-guide/settings/notifications-and-security#create-a-notification-setting): **Email**, **SMS**, **Phone Call** or **Webhook**, the **Notification Channel**, **Events to Subscribe** and **Enable Notification**.
-- [Manage Notification Settings](https://docs.wiil.io/docs/user-guide/settings/notifications-and-security#manage-notification-settings): the row menu (**Copy ID**, **View Details**, **Edit**, **Enable** or **Disable**, **Delete**).
+- [Create a Notification Setting](https://docs.wiil.io/docs/user-guide/settings/notifications-and-security#create-a-notification-setting): **Email**, **SMS** or **Phone Call**, the **Notification Channel**, **Events to Subscribe** and **Enable Notification**; webhooks are set up under **Developer** → **Webhooks**.
+- [Manage Notification Settings](https://docs.wiil.io/docs/user-guide/settings/notifications-and-security#manage-notification-settings): the row menu (**Copy ID**, **View Details**, **Edit**, **Enable** or **Disable**, **Delete**); an old **Webhook** setting shows **Inactive** and can only be copied or deleted.
 - [Account Security](https://docs.wiil.io/docs/user-guide/settings/notifications-and-security#account-security): **Authenticator Apps**, **Recovery Codes** and **Connected Chats**.
 - [Set Up an Authenticator App](https://docs.wiil.io/docs/user-guide/settings/notifications-and-security#set-up-an-authenticator-app): **Google Authenticator** or **Microsoft Authenticator**, scan the code, enter the six-digit code, and save your recovery codes.
 - [Manage Your Authenticators](https://docs.wiil.io/docs/user-guide/settings/notifications-and-security#manage-your-authenticators): **Remove**; removing the last one turns off two-step verification; the device limit.
@@ -973,11 +1051,40 @@ Sections:
 - [Verify It's You](https://docs.wiil.io/docs/user-guide/settings/notifications-and-security#verify-its-you): enter an authenticator code, or **Use a Recovery Code Instead**, for protected actions.
 - [Connected Chats](https://docs.wiil.io/docs/user-guide/settings/notifications-and-security#connected-chats): WIIL chats on Telegram, WhatsApp, Messenger or Instagram that can manage your account; **Disconnect**, and connecting by typing "sign in".
 Example questions:
-- How do I send notifications to a webhook?
+- How do I get notified by text when a new order comes in?
 - How do I turn on two-step verification?
 - How do I get new recovery codes?
 - How do I disconnect a chat from my account?
 - What happens if I remove my authenticator app?
+
+## Webhooks
+
+URL: https://docs.wiil.io/docs/developer/guides/webhooks
+In the console: **Developer** → **Webhooks** (**Add Webhook**).
+Use when: The merchant or their developer wants WIIL to send events (new customers, appointments, reservations, orders, property inquiries and more) to their own system, or asks what a webhook request contains, how retries work, or which events are sent.
+Sections:
+- [How Webhooks Work](https://docs.wiil.io/docs/developer/guides/webhooks#how-webhooks-work): one notification per event, sent to every webhook whose events match.
+- [Set Up a Webhook](https://docs.wiil.io/docs/developer/guides/webhooks#set-up-a-webhook): **Add Webhook**, **Your Link**, **When To Send**, **Save Webhook** and **Delete Webhook**; requests are sent as POST; the "already exists" and "Use a public URL." messages.
+- [Your Signing Secret](https://docs.wiil.io/docs/developer/guides/webhooks#your-signing-secret): open a webhook, then **Show Signing Secret**, **Copy Signing Secret** or **Rotate Secret**.
+- [Which Webhooks Get an Event](https://docs.wiil.io/docs/developer/guides/webhooks#which-webhooks-get-an-event): matching on event names; one action can send more than one event; every occurrence of an event is sent.
+- [Request Body](https://docs.wiil.io/docs/developer/guides/webhooks#request-body): id, eventType, timestamp, organizationId, metadata, object and expiresAt, and the record shapes in object.
+- [Request Headers](https://docs.wiil.io/docs/developer/guides/webhooks#request-headers): Wiil-Subscription-Id, Wiil-Event-type, Wiil-Priority, Wiil-Timestamp, Wiil-Request-Id, Wiil-Signature and the others.
+- [Delivery and Retries](https://docs.wiil.io/docs/developer/guides/webhooks#delivery-and-retries): any 2xx counts as delivered, 30-second timeout, 3 quick retries, then up to 5 later retries over about 12 hours; no retry on 4xx other than 429, redirects or private addresses; events can arrive out of order.
+- [Signature](https://docs.wiil.io/docs/developer/guides/webhooks#signature): the Wiil-Signature format and how to check it with your webhook's signing secret.
+- [Events](https://docs.wiil.io/docs/developer/guides/webhooks#events): the 28 events sent to webhooks, when each is sent and what object holds.
+- [Events Not Sent to Webhooks](https://docs.wiil.io/docs/developer/guides/webhooks#events-not-sent-to-webhooks): conversations, low inventory, cancellations, handovers, memberships, shipping and payment links.
+- [Sample Receiver](https://docs.wiil.io/docs/developer/guides/webhooks#sample-receiver): a minimal Express receiver that checks the signature, answers fast and skips repeated IDs.
+- [Sample Bodies](https://docs.wiil.io/docs/developer/guides/webhooks#sample-bodies): full request bodies for wiil.new-menu-order, wiil.appointment-confirmation, wiil.service-status-change and wiil.agent_created.
+- [Record Shapes](https://docs.wiil.io/docs/developer/guides/webhooks#record-shapes): every field of each record object holds (customers, appointments, reservations, orders, property inquiries, agents, documents, service status, phone number requests).
+Example questions:
+- How do I send new orders to my own system?
+- Which events can a webhook get?
+- What does a webhook request look like?
+- Does WIIL retry a webhook that fails?
+- How do I verify the webhook signature?
+- Where do I find my webhook signing secret?
+- What fields does a webhook order or appointment contain?
+- Why doesn't my webhook get membership or handover events?
 
 ## How Settings Work
 
@@ -1042,6 +1149,7 @@ Example questions:
 ## Order Settings
 
 URL: https://docs.wiil.io/docs/user-guide/settings/order-settings
+Video: https://www.youtube.com/watch?v=0dBSWQpcjzo (How to Let Guests Order From Their Table in WIIL, about 85 s)
 In the console: **Menu** → **Settings** on the **Menu** tab (**Menu Order Settings**, with **Orders** and **Dine-in**), **Products** → **Settings** (**Product Order Settings**), and a branch's **Settings** tab under **Business Settings** → **Branches**.
 Use when: The merchant wants to change order limits, staff options while taking orders, late times, table and room QR ordering, or product order settings, business-wide or for one branch.
 Sections:
@@ -1123,11 +1231,12 @@ Example questions:
 ## Tax Settings
 
 URL: https://docs.wiil.io/docs/user-guide/settings/tax-settings
+Video: https://www.youtube.com/watch?v=QUT9kty3IpM (How to Set Up Taxes in WIIL, about 85 s)
 In the console: The account menu (your name at the foot of the sidebar) → **Manage** → **Settings** → **Business** → **Tax Settings** (the **Taxes** page).
 Use when: The merchant wants to add, edit, turn off or delete taxes, set what a tax applies to and whether prices include it, draft taxes with AI, or know where taxes show.
 Sections:
 - [Open Tax Settings](https://docs.wiil.io/docs/user-guide/settings/tax-settings#open-tax-settings): account menu → **Manage** → **Settings** → **Tax Settings**; owners and admins land on **Account**, everyone else on **Tax Settings**.
-- [The Taxes List](https://docs.wiil.io/docs/user-guide/settings/tax-settings#the-taxes-list): each tax marked **On** or **Off**, **Search taxes...**, **Add Tax**, **Tax Details**, and the row menu (**View**, **Edit**, **Turn off** or **Turn on**, **Delete**); **Delete** has no confirmation.
+- [The Taxes List](https://docs.wiil.io/docs/user-guide/settings/tax-settings#the-taxes-list): each tax marked **On** or **Off**, **Search taxes...**, **Add Tax**, **Tax Details**, and the row menu (**View**, **Edit**, **Turn off** or **Turn on**, **Delete**); **Delete** asks first.
 - [Add a Tax](https://docs.wiil.io/docs/user-guide/settings/tax-settings#add-a-tax): **Name**, **Tax type** (**Percent (%)** or **Fixed amount ($)**), **Amount** (a percent can't be more than 100), **Status** and **Add**; the **Currency** field when the business has no currency.
 - [More Options](https://docs.wiil.io/docs/user-guide/settings/tax-settings#more-options): **Apply to** (**Whole order**, **Each item**, **Services**, **Delivery**), **For**, **Price includes tax?**, **Add to other taxes?**, **Order** and **External ID**.
 - [How Apply To and For Work Together](https://docs.wiil.io/docs/user-guide/settings/tax-settings#how-apply-to-and-for-work-together): both choices must match what is charged; where **Whole order**, **Each item**, **Services** and **Delivery** add the tax and when; taxes added in **Order**; **Add to other taxes?** stacking; taxes picked on items under **Taxes** on each product, menu item, service, room type and rental; **Item sets** isn't used for tax.
@@ -1146,6 +1255,7 @@ Example questions:
 ## Discount Settings
 
 URL: https://docs.wiil.io/docs/user-guide/settings/discount-settings
+Video: https://www.youtube.com/watch?v=jf16gTMstvU (How to Create Discounts in WIIL, about 85 s)
 In the console: The account menu (your name at the foot of the sidebar) → **Manage** → **Settings** → **Business** → **Discount Settings** (the **Discounts** page).
 Use when: The merchant wants to add, edit, turn on or off or delete discounts and codes, set where a discount applies, who can use it, usage limits or dates, build discounts with AI, or know where discounts show.
 Sections:
@@ -1155,7 +1265,7 @@ Sections:
 - [More Options](https://docs.wiil.io/docs/user-guide/settings/discount-settings#more-options): **Apply to**, **For**, **Order**, **Works with other deals?**, **New customers only?**, **Min cart total**, **Customer group**, **Total uses**, **Per person**, **Starts**, **Ends**, **External ID** and **Currency**.
 - [Discount Fields](https://docs.wiil.io/docs/user-guide/settings/discount-settings#discount-fields): every discount field with what it does and its default, and where a save problem shows.
 - [View, Edit or Turn Off a Discount](https://docs.wiil.io/docs/user-guide/settings/discount-settings#view-edit-or-turn-off-a-discount): **View** (**Discount Details**), **Edit** and **Save**, and **Turn on** or **Turn off**, which save straight away.
-- [Delete a Discount](https://docs.wiil.io/docs/user-guide/settings/discount-settings#delete-a-discount): **Delete** in the **…** menu removes it straight away with no confirmation; turn it off instead to keep it.
+- [Delete a Discount](https://docs.wiil.io/docs/user-guide/settings/discount-settings#delete-a-discount): **Delete** in the **…** menu asks first, then removes it; turn it off instead to keep it.
 - [Build Discounts With AI](https://docs.wiil.io/docs/user-guide/settings/discount-settings#build-discounts-with-ai): **Build with AI** from notes, up to 8 files or a link, **Build my catalog**, checking up to 10 drafts, **Save all**, and **Set your currency** first.
 - [Where Discounts Show](https://docs.wiil.io/docs/user-guide/settings/discount-settings#where-discounts-show): the **Discount** line on kitchen and shop orders, and the discount name in each **History** entry on a contact's **Account** tab.
 Example questions:
@@ -1278,6 +1388,7 @@ Example questions:
 ## Operations Mode
 
 URL: https://docs.wiil.io/docs/user-guide/operations/operations-mode
+Video: https://www.youtube.com/watch?v=gd6NEwGzqIg (How to Use Operations Mode in WIIL, about 80 s)
 In the console: **Operations Mode** next to the greeting on **Home**, or in the account menu (your name at the foot of the sidebar); it opens on **Now**.
 Use when: The merchant wants to open or leave Operations Mode, find their way around its top bar and screens, choose its screens, or understand **Needs You**, the primary action and the rest of **Now**.
 Sections:
@@ -1300,6 +1411,7 @@ Example questions:
 ## Restaurant and Front Desk Views
 
 URL: https://docs.wiil.io/docs/user-guide/operations/staff-views
+Video: https://www.youtube.com/watch?v=aXt1tb0h7mA (How to Use Staff Views in WIIL, about 80 s)
 In the console: **Operations Mode** → **Now** (the restaurant cards when food orders are on; the front desk when appointments or memberships are on without food orders).
 Use when: The merchant wants to use **Now** in Operations Mode to follow orders, run food and seat guests, or to find customers and work through today's bookings and check-ins at the front desk.
 Sections:
@@ -1317,6 +1429,9 @@ Example questions:
 ## Campaigns
 
 URL: https://docs.wiil.io/docs/user-guide/campaigns
+Video: https://www.youtube.com/watch?v=DTcz313ECRQ (How to Create a Text or Email Campaign in WIIL, about 80 s)
+Video: https://www.youtube.com/watch?v=iYALODisWu0 (How to Create a Call Campaign in WIIL, about 85 s)
+Video: https://www.youtube.com/watch?v=BpdyhxnAbOI (How to Run and Manage Campaigns in WIIL, about 85 s)
 In the console: **Campaigns** in the sidebar under **Conversations**, with the **Campaigns** and **Message Templates** tabs; **New Campaign** opens the **New Campaign** sheet.
 Use when: The merchant wants to phone, email or text many customers at once, now or at a set time, follow a campaign's progress and results, pause, stop, edit, duplicate or delete a campaign, or understand opt-outs.
 Sections:
@@ -1341,6 +1456,7 @@ Example questions:
 ## Message Templates
 
 URL: https://docs.wiil.io/docs/user-guide/campaigns/message-templates
+Video: https://www.youtube.com/watch?v=RzWtKSXo7c8 (How to Write Message Templates in WIIL, about 85 s)
 In the console: **Campaigns** in the sidebar (under **Conversations**) → **Message Templates** tab.
 Use when: The merchant wants to write, build, turn on or off, duplicate or delete the saved emails and texts their campaigns send, or find out why a template isn't offered in a campaign.
 Sections:
@@ -1358,6 +1474,9 @@ Example questions:
 ## Website and Domains
 
 URL: https://docs.wiil.io/docs/user-guide/settings/website-and-domains
+Video: https://www.youtube.com/watch?v=x3WaHPyV-T0 (How to Claim Your Free WIIL Website Address, about 70 s)
+Video: https://www.youtube.com/watch?v=cYMD0V0OpyA (How to Upload Your Website to WIIL, about 85 s)
+Video: https://www.youtube.com/watch?v=4CtYyHZJW4I (How to Connect Your Own Domain to WIIL, about 80 s)
 In the console: The account menu (your name at the foot of the sidebar) → **Manage** → **Settings** → **Business** → **Website & Domains**, with the **Website**, **Banners** and **Addresses** tabs; web console only, not in the phone app.
 Use when: The merchant wants to claim their free WIIL address, upload or update their website, choose its assistant, roll back or take the site offline, connect or disconnect their own domain, add banners, or find where catalog web pages are managed.
 Sections:
@@ -1383,6 +1502,7 @@ Example questions:
 ## Connected Apps
 
 URL: https://docs.wiil.io/docs/user-guide/settings/connected-apps
+Video: https://www.youtube.com/watch?v=mVY2CAq4cmM (How to Connect Your Business Apps to WIIL, about 85 s)
 In the console: The account menu (your name at the foot of the sidebar) → **Connected Apps**, with the **Business Apps**, **AI Apps** and **Custom Connectors** tabs.
 Use when: The merchant wants to connect a business app such as Square, choose what it syncs, run or review syncs, decide who owns each catalog, disconnect or remove an app, or connect AI apps or custom connectors.
 Sections:
@@ -1430,6 +1550,7 @@ Example questions:
 ## Set Up Your Restaurant
 
 URL: https://docs.wiil.io/docs/user-guide/setup-guides/restaurant
+Video: https://www.youtube.com/watch?v=d1OjA6L4x1Y (How to Set Up Your Restaurant in WIIL, about 85 s)
 In the console: a step-by-step checklist across the console, from **My Services** (**Food orders**, **Tables & seats**) to the **Menu**, **Kitchen**, **Table Reservations**, **Agents** and **Operations Mode**.
 Use when: a restaurant or café owner asks how to set up WIIL from start to finish, or what to do next.
 Sections:
@@ -1458,6 +1579,7 @@ Example questions:
 ## Set Up Your Store
 
 URL: https://docs.wiil.io/docs/user-guide/setup-guides/store
+Video: https://www.youtube.com/watch?v=lc99j9wymQs (How to Set Up Your Store in WIIL, about 85 s)
 In the console: a step-by-step checklist across the console, from **My Services** (**Things you sell**) to **Products**, **Shipping & Delivery**, **Orders** (Shop Orders), **Agents** and **Channels**.
 Use when: a shop or retail owner asks how to set up WIIL to sell products, from start to finish, or what to do next.
 Sections:
@@ -1486,6 +1608,7 @@ Example questions:
 ## Set Up Your Salon or Spa
 
 URL: https://docs.wiil.io/docs/user-guide/setup-guides/salon
+Video: https://www.youtube.com/watch?v=NlLhEzXkea4 (How to Set Up Your Salon or Spa in WIIL, about 85 s)
 In the console: a step-by-step checklist across the console, from **My Services** (**Visits & appointments**) and **Service Settings** (**Salon and beauty**) to **Services**, **Appointments**, **Contacts**, **Agents** and **Operations Mode**.
 Use when: a salon or spa owner asks how to set up WIIL from start to finish, or what to do next.
 Sections:
@@ -1514,12 +1637,13 @@ Example questions:
 ## Set Up Your Gym or Studio
 
 URL: https://docs.wiil.io/docs/user-guide/setup-guides/gym
-In the console: a step-by-step checklist across the console, from **My Services** (**Visits & appointments**, **Memberships**) and **Service Settings** (**Fitness**) to **Services**, **Memberships**, **Agents** and **Operations Mode**.
+Video: https://www.youtube.com/watch?v=tXS18RaLw0k (How to Set Up Your Gym or Studio in WIIL, about 85 s)
+In the console: a step-by-step checklist across the console, from **My Services** (**Memberships**, which includes **Visits & appointments**) and **Service Settings** (**Fitness**) to **Services**, **Memberships**, **Agents** and **Operations Mode**.
 Use when: a gym or fitness studio owner asks how to set up WIIL from start to finish, or what to do next.
 Sections:
 - [Your Setup Checklist](https://docs.wiil.io/docs/user-guide/setup-guides/gym#your-setup-checklist): the 14 steps in order, each linking to its section.
 - [1. Create Your Account and Business](https://docs.wiil.io/docs/user-guide/setup-guides/gym#1-create-your-account-and-business): sign in, pick the card that fits your business, and add the address.
-- [2. Turn On Your Services](https://docs.wiil.io/docs/user-guide/setup-guides/gym#2-turn-on-your-services): **Visits & appointments** and **Memberships** in **My Services**.
+- [2. Turn On Your Services](https://docs.wiil.io/docs/user-guide/setup-guides/gym#2-turn-on-your-services): **Memberships** in **My Services**; it includes **Visits & appointments**.
 - [3. Choose Your Business Type](https://docs.wiil.io/docs/user-guide/setup-guides/gym#3-choose-your-business-type): **Fitness** in **Service Settings**; it changes words only.
 - [4. Business Details and Hours](https://docs.wiil.io/docs/user-guide/setup-guides/gym#4-business-details-and-hours): Account Information, branches and opening hours.
 - [5. Taxes and Discounts](https://docs.wiil.io/docs/user-guide/setup-guides/gym#5-taxes-and-discounts): taxes and discounts.
@@ -1542,6 +1666,7 @@ Example questions:
 ## Set Up Your Hotel
 
 URL: https://docs.wiil.io/docs/user-guide/setup-guides/hotel
+Video: https://www.youtube.com/watch?v=jnDy27syEy0 (How to Set Up Your Hotel in WIIL, about 85 s)
 In the console: a step-by-step checklist from **My Services** (**Room stays**) to **Rooms**, **Room Bookings**, **Agents** and **Operations Mode**.
 Use when: a hotel owner asks how to set up WIIL from start to finish, or what to do next.
 Sections:
@@ -1570,6 +1695,7 @@ Example questions:
 ## Set Up Your Clinic or Practice
 
 URL: https://docs.wiil.io/docs/user-guide/setup-guides/clinic
+Video: https://www.youtube.com/watch?v=apFhK_pYuyw (How to Set Up Your Clinic or Practice in WIIL, about 85 s)
 In the console: a step-by-step checklist from **My Services** (**Visits & appointments**) and **Service Settings** to **Services**, **Appointments**, **Contacts** and **Agents**.
 Use when: a clinic, consultant or practice owner asks how to set up WIIL for appointments from start to finish.
 Sections:
@@ -1598,6 +1724,7 @@ Example questions:
 ## Set Up Your Rental Business
 
 URL: https://docs.wiil.io/docs/user-guide/setup-guides/rental
+Video: https://www.youtube.com/watch?v=g_UQ-EdWFjM (How to Set Up Your Rental Business in WIIL, about 85 s)
 In the console: a step-by-step checklist from **My Services** (**Rentals**) to **Rentals**, **Rental Bookings**, **Agents** and **Channels**.
 Use when: a rental business owner (equipment, vehicles or anything customers rent and return) asks how to set up WIIL from start to finish.
 Sections:
@@ -1626,6 +1753,7 @@ Example questions:
 ## Set Up Your Real Estate Business
 
 URL: https://docs.wiil.io/docs/user-guide/setup-guides/real-estate
+Video: https://www.youtube.com/watch?v=xAFEPqpIRP4 (How to Set Up Your Real Estate Business in WIIL, about 85 s)
 In the console: a step-by-step checklist from **My Services** (**Places to buy or lease**) to **Your Places**, **Who's Interested**, **Agents** and **Channels**.
 Use when: a real estate agency asks how to set up WIIL to list places and handle inquiries and viewings.
 Sections:
@@ -1666,12 +1794,13 @@ Example questions:
 ## Set Up Classes and Workshops
 
 URL: https://docs.wiil.io/docs/user-guide/setup-guides/classes
-In the console: a step-by-step checklist across **My Services** (**Visits & appointments**, and **Memberships** for passes), **Service Settings**, **Services** and its **Timetable** tab, **Memberships**, **Agents** and **Operations Mode**.
+Video: https://www.youtube.com/watch?v=GvlY6o34xps (How to Set Up Classes and Workshops in WIIL, about 85 s)
+In the console: a step-by-step checklist across **My Services** (**Visits & appointments**, or **Memberships** for passes, which includes it), **Service Settings**, **Services** and its **Timetable** tab, **Memberships**, **Agents** and **Operations Mode**.
 Use when: any business that runs classes, workshops or lessons (cooking, art, music, dance, language, tutoring, driving lessons, yoga, kids' activities) asks how to set up WIIL.
 Sections:
 - [Your Setup Checklist](https://docs.wiil.io/docs/user-guide/setup-guides/classes#your-setup-checklist): the 14 steps in order, each linking to its section.
 - [1. Create Your Account and Business](https://docs.wiil.io/docs/user-guide/setup-guides/classes#1-create-your-account-and-business): sign in, pick the card that fits your business, and add the address.
-- [2. Turn On Your Services](https://docs.wiil.io/docs/user-guide/setup-guides/classes#2-turn-on-your-services): **Visits & appointments**, and **Memberships** for class passes.
+- [2. Turn On Your Services](https://docs.wiil.io/docs/user-guide/setup-guides/classes#2-turn-on-your-services): **Visits & appointments**, or **Memberships** for class passes, which includes it.
 - [3. Choose Your Business Type](https://docs.wiil.io/docs/user-guide/setup-guides/classes#3-choose-your-business-type): for example **Education and training** for lessons or **Fitness** for classes; it changes words only.
 - [4. Business Details and Hours](https://docs.wiil.io/docs/user-guide/setup-guides/classes#4-business-details-and-hours): Account Information, branches and opening hours.
 - [5. Taxes](https://docs.wiil.io/docs/user-guide/setup-guides/classes#5-taxes): a tax on classes, picked under **Taxes**, in **Price & Length**, on each service.

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T21:24:34.295Z",
+  "generatedAt": "2026-12-04T09:00:11.874Z",
   "channel": {
     "id": "UCzZ_rOdsEtw2VjsXdDBgnmg",
     "name": "Wiil Team",
@@ -398,6 +398,2317 @@
         "How do I send a payment link or give a refund?"
       ],
       "publishedAt": "2026-11-30T21:22:03Z"
+    },
+    {
+      "id": "09-claim-your-wiil-address",
+      "title": "How to Claim Your Free WIIL Website Address",
+      "summary": "Claim your free WIIL website address before you upload a website.",
+      "youtubeId": "x3WaHPyV-T0",
+      "url": "https://www.youtube.com/watch?v=x3WaHPyV-T0",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/x3WaHPyV-T0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/x3WaHPyV-T0/maxresdefault.jpg",
+      "durationSeconds": 72,
+      "language": "en",
+      "captions": true,
+      "playlist": "Website and Domains",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLXIu6KX-naJE",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/settings/website-and-domains#claim-your-wiil-address",
+      "consoleRoutes": [
+        "/business-settings/organization/domains"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Intro"
+        },
+        {
+          "start": 11,
+          "title": "Open Website & Domains"
+        },
+        {
+          "start": 28,
+          "title": "Claim Your Address"
+        },
+        {
+          "start": 57,
+          "title": "What's Next"
+        }
+      ],
+      "questions": [
+        "How do I get a website address?",
+        "How do I claim my free WIIL address?",
+        "Which addresses does my WIIL name give me?",
+        "Why is Upload New Version turned off?"
+      ],
+      "publishedAt": "2026-11-30T22:25:15Z"
+    },
+    {
+      "id": "10-upload-your-website",
+      "title": "How to Upload Your Website to WIIL",
+      "summary": "Put your website online with WIIL by uploading it as one ZIP file.",
+      "youtubeId": "cYMD0V0OpyA",
+      "url": "https://www.youtube.com/watch?v=cYMD0V0OpyA",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/cYMD0V0OpyA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/cYMD0V0OpyA/maxresdefault.jpg",
+      "durationSeconds": 83,
+      "language": "en",
+      "captions": true,
+      "playlist": "Website and Domains",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLXIu6KX-naJE",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/settings/website-and-domains#upload-your-website",
+      "consoleRoutes": [
+        "/business-settings/organization/domains"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Intro"
+        },
+        {
+          "start": 11,
+          "title": "Open Website & Domains"
+        },
+        {
+          "start": 23,
+          "title": "Choose Your ZIP"
+        },
+        {
+          "start": 37,
+          "title": "Upload And Check"
+        },
+        {
+          "start": 50,
+          "title": "Keep It Up To Date"
+        },
+        {
+          "start": 64,
+          "title": "Roll Back Or Go Offline"
+        }
+      ],
+      "questions": [
+        "How do I upload my website to WIIL?",
+        "What does my website ZIP need?",
+        "How do I roll back my website to an earlier version?",
+        "How do I take my website offline?"
+      ],
+      "publishedAt": "2026-11-30T22:25:26Z"
+    },
+    {
+      "id": "11-connect-your-own-domain",
+      "title": "How to Connect Your Own Domain to WIIL",
+      "summary": "Connect a domain you already own to WIIL, for your website, customer portal or check-in kiosk.",
+      "youtubeId": "4CtYyHZJW4I",
+      "url": "https://www.youtube.com/watch?v=4CtYyHZJW4I",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/4CtYyHZJW4I",
+      "thumbnailUrl": "https://i.ytimg.com/vi/4CtYyHZJW4I/maxresdefault.jpg",
+      "durationSeconds": 82,
+      "language": "en",
+      "captions": true,
+      "playlist": "Website and Domains",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLXIu6KX-naJE",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/settings/website-and-domains#connect-your-own-domain",
+      "consoleRoutes": [
+        "/business-settings/organization/domains"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Intro"
+        },
+        {
+          "start": 11,
+          "title": "Enter the Address"
+        },
+        {
+          "start": 31,
+          "title": "Add the DNS Record"
+        },
+        {
+          "start": 52,
+          "title": "Check the Connection"
+        },
+        {
+          "start": 69,
+          "title": "Your Connected Domain"
+        }
+      ],
+      "questions": [
+        "How do I connect my own domain to WIIL?",
+        "What DNS record do I add for my domain?",
+        "Why does my domain say Waiting For DNS or Checking Connection?",
+        "Can I finish connecting my domain later?"
+      ],
+      "publishedAt": "2026-12-02T00:09:10Z"
+    },
+    {
+      "id": "12-put-your-catalog-online",
+      "title": "How to Put Your WIIL Catalog Online",
+      "summary": "Put your menu online on its own web page with WIIL.",
+      "youtubeId": "CgrH_t87zns",
+      "url": "https://www.youtube.com/watch?v=CgrH_t87zns",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/CgrH_t87zns",
+      "thumbnailUrl": "https://i.ytimg.com/vi/CgrH_t87zns/maxresdefault.jpg",
+      "durationSeconds": 74,
+      "language": "en",
+      "captions": true,
+      "playlist": "Website and Domains",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLXIu6KX-naJE",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/catalogs/catalog-web-pages",
+      "consoleRoutes": [
+        "/platform_services/menus-catalog",
+        "/web-catalog/[configId]/editor",
+        "/business-settings/organization/domains"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Open the Editor"
+        },
+        {
+          "start": 18,
+          "title": "Make It Yours"
+        },
+        {
+          "start": 31,
+          "title": "Go Live"
+        },
+        {
+          "start": 45,
+          "title": "Add an Offer Banner"
+        },
+        {
+          "start": 62,
+          "title": "Products and Services"
+        }
+      ],
+      "questions": [
+        "How do I put my menu online?",
+        "How do I change the look of my catalog web page?",
+        "How do I get the link to my live menu page?",
+        "How do I add an offer banner to my website?"
+      ],
+      "publishedAt": "2026-12-02T00:09:37Z"
+    },
+    {
+      "id": "13-add-your-menu",
+      "title": "How to Add Your Menu to WIIL",
+      "summary": "Add your menu to WIIL yourself.",
+      "youtubeId": "ody2yk2wR8o",
+      "url": "https://www.youtube.com/watch?v=ody2yk2wR8o",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/ody2yk2wR8o",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ody2yk2wR8o/maxresdefault.jpg",
+      "durationSeconds": 86,
+      "language": "en",
+      "captions": true,
+      "playlist": "Catalogs and Ask Wiil",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLYraapZDJgeA",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/catalogs/menu",
+      "consoleRoutes": [
+        "/platform_services/menus-catalog"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Open Your Menu"
+        },
+        {
+          "start": 13,
+          "title": "Add a Category"
+        },
+        {
+          "start": 23,
+          "title": "Add a Menu Item"
+        },
+        {
+          "start": 38,
+          "title": "Add Sizes"
+        },
+        {
+          "start": 51,
+          "title": "Add a Modifier Group"
+        },
+        {
+          "start": 71,
+          "title": "Save and See It"
+        }
+      ],
+      "questions": [
+        "How do I add a menu item?",
+        "How do I add a category to my menu?",
+        "How do I add sizes to a menu item?",
+        "How do I add add-ons like extra cheese?"
+      ],
+      "publishedAt": "2026-12-02T00:09:38Z"
+    },
+    {
+      "id": "14-add-your-products",
+      "title": "How to Add Your Products to WIIL",
+      "summary": "Add your products to WIIL, so your assistant can sell them.",
+      "youtubeId": "X9SEuYazR-c",
+      "url": "https://www.youtube.com/watch?v=X9SEuYazR-c",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/X9SEuYazR-c",
+      "thumbnailUrl": "https://i.ytimg.com/vi/X9SEuYazR-c/maxresdefault.jpg",
+      "durationSeconds": 85,
+      "language": "en",
+      "captions": true,
+      "playlist": "Catalogs and Ask Wiil",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLYraapZDJgeA",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/catalogs/products",
+      "consoleRoutes": [
+        "/platform_services/products"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Intro"
+        },
+        {
+          "start": 10,
+          "title": "Category and Product"
+        },
+        {
+          "start": 29,
+          "title": "Add Sizes"
+        },
+        {
+          "start": 39,
+          "title": "Set Stock"
+        },
+        {
+          "start": 52,
+          "title": "Scan Stock"
+        },
+        {
+          "start": 62,
+          "title": "Make a Product Set"
+        },
+        {
+          "start": 73,
+          "title": "Your Products"
+        }
+      ],
+      "questions": [
+        "How do I add a product?",
+        "How do I add sizes to a product?",
+        "How do I set stock for each size?",
+        "How do I make a product bundle?"
+      ],
+      "publishedAt": "2026-12-02T00:09:51Z"
+    },
+    {
+      "id": "15-add-your-services",
+      "title": "How to Add Your Services and Timetable in WIIL",
+      "summary": "Add the services customers book with you, and set your weekly class times, in the WIIL web console.",
+      "youtubeId": "7aC3zTcF1UI",
+      "url": "https://www.youtube.com/watch?v=7aC3zTcF1UI",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/7aC3zTcF1UI",
+      "thumbnailUrl": "https://i.ytimg.com/vi/7aC3zTcF1UI/maxresdefault.jpg",
+      "durationSeconds": 98,
+      "language": "en",
+      "captions": true,
+      "playlist": "Catalogs and Ask Wiil",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLYraapZDJgeA",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/catalogs/services",
+      "consoleRoutes": [
+        "/platform_services/services",
+        "/service-providers",
+        "/timetable"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Intro"
+        },
+        {
+          "start": 12,
+          "title": "Add a Service"
+        },
+        {
+          "start": 36,
+          "title": "Providers and Staff"
+        },
+        {
+          "start": 57,
+          "title": "Set the Schedule"
+        },
+        {
+          "start": 82,
+          "title": "Your Timetable"
+        }
+      ],
+      "questions": [
+        "How do I add a service?",
+        "How do I add a service provider?",
+        "How do I choose which staff can be booked for a service?",
+        "How do I set a weekly class time?"
+      ],
+      "publishedAt": "2026-12-02T00:12:06Z"
+    },
+    {
+      "id": "16-create-a-membership-plan",
+      "title": "How to Create a Membership Plan in WIIL",
+      "summary": "Create a membership plan in WIIL, then add and check in your first member.",
+      "youtubeId": "d20zPPWixBU",
+      "url": "https://www.youtube.com/watch?v=d20zPPWixBU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/d20zPPWixBU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/d20zPPWixBU/maxresdefault.jpg",
+      "durationSeconds": 88,
+      "language": "en",
+      "captions": true,
+      "playlist": "Catalogs and Ask Wiil",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLYraapZDJgeA",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/catalogs/memberships",
+      "consoleRoutes": [
+        "/platform_services/memberships/plans",
+        "/platform_services/memberships/members",
+        "/platform_services/memberships/check-in"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Intro"
+        },
+        {
+          "start": 11,
+          "title": "Create the Plan"
+        },
+        {
+          "start": 38,
+          "title": "Finish Setup"
+        },
+        {
+          "start": 52,
+          "title": "Add a Member"
+        },
+        {
+          "start": 70,
+          "title": "Check Members In"
+        }
+      ],
+      "questions": [
+        "How do I create a membership plan?",
+        "How do I finish membership setup?",
+        "How do I add a member?",
+        "How do I check a member in?"
+      ],
+      "publishedAt": "2026-12-02T00:12:13Z"
+    },
+    {
+      "id": "17-add-your-rooms",
+      "title": "How to Add Your Rooms to WIIL",
+      "summary": "Add the rooms guests can book in the WIIL web console.",
+      "youtubeId": "eMR9n0hey3k",
+      "url": "https://www.youtube.com/watch?v=eMR9n0hey3k",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/eMR9n0hey3k",
+      "thumbnailUrl": "https://i.ytimg.com/vi/eMR9n0hey3k/maxresdefault.jpg",
+      "durationSeconds": 84,
+      "language": "en",
+      "captions": true,
+      "playlist": "Catalogs and Ask Wiil",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLYraapZDJgeA",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/catalogs/rooms-and-rentals#create-a-room-type",
+      "consoleRoutes": [
+        "/platform_services/reservable-assets/rooms"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Open Rooms"
+        },
+        {
+          "start": 14,
+          "title": "Create a Room Type"
+        },
+        {
+          "start": 30,
+          "title": "Add Your Rooms"
+        },
+        {
+          "start": 40,
+          "title": "Price and Stay Rules"
+        },
+        {
+          "start": 55,
+          "title": "Room Settings"
+        },
+        {
+          "start": 66,
+          "title": "See It in the List"
+        }
+      ],
+      "questions": [
+        "How do I add a room type?",
+        "How do I add the rooms guests can book?",
+        "How do I set a nightly room price?",
+        "Where do I set check-in and check-out times?"
+      ],
+      "publishedAt": "2026-12-02T00:12:33Z"
+    },
+    {
+      "id": "18-add-a-rental",
+      "title": "How to Add a Rental in WIIL",
+      "summary": "Add something customers can rent, like a bike, in the WIIL web console.",
+      "youtubeId": "L7IMnpi_qd4",
+      "url": "https://www.youtube.com/watch?v=L7IMnpi_qd4",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/L7IMnpi_qd4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/L7IMnpi_qd4/maxresdefault.jpg",
+      "durationSeconds": 76,
+      "language": "en",
+      "captions": true,
+      "playlist": "Catalogs and Ask Wiil",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLYraapZDJgeA",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/catalogs/rooms-and-rentals#create-a-rental",
+      "consoleRoutes": [
+        "/platform_services/reservable-assets/rentals"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Open Rentals"
+        },
+        {
+          "start": 11,
+          "title": "Add a Category"
+        },
+        {
+          "start": 21,
+          "title": "Create the Rental"
+        },
+        {
+          "start": 38,
+          "title": "Price and Rules"
+        },
+        {
+          "start": 55,
+          "title": "See It in the List"
+        }
+      ],
+      "questions": [
+        "How do I add a rental?",
+        "How do I add the items customers can rent?",
+        "How do I set an hourly rental price?",
+        "How do I add cleaning time between rentals?"
+      ],
+      "publishedAt": "2026-12-02T00:12:46Z"
+    },
+    {
+      "id": "19-add-a-property",
+      "title": "How to Add a Property Listing in WIIL",
+      "summary": "Add a property listing to Your Places in the WIIL web console.",
+      "youtubeId": "xFVumIvp9sc",
+      "url": "https://www.youtube.com/watch?v=xFVumIvp9sc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/xFVumIvp9sc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/xFVumIvp9sc/maxresdefault.jpg",
+      "durationSeconds": 84,
+      "language": "en",
+      "captions": true,
+      "playlist": "Catalogs and Ask Wiil",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLYraapZDJgeA",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/catalogs/properties",
+      "consoleRoutes": [
+        "/platform_services/property-mgt/properties"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Open Your Places"
+        },
+        {
+          "start": 11,
+          "title": "Add a Category and Address"
+        },
+        {
+          "start": 29,
+          "title": "Add a Place"
+        },
+        {
+          "start": 45,
+          "title": "Details and Price"
+        },
+        {
+          "start": 64,
+          "title": "Save and See It"
+        }
+      ],
+      "questions": [
+        "How do I add a property listing?",
+        "How do I add an address for a property?",
+        "How do I set a property's price and status?",
+        "Why is my new property faded?"
+      ],
+      "publishedAt": "2026-12-02T23:32:14Z"
+    },
+    {
+      "id": "20-handle-property-inquiries",
+      "title": "How to Handle Property Inquiries in WIIL",
+      "summary": "Follow up with the people who ask about your places, in the WIIL web console.",
+      "youtubeId": "UZgWJ5SYNCY",
+      "url": "https://www.youtube.com/watch?v=UZgWJ5SYNCY",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/UZgWJ5SYNCY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/UZgWJ5SYNCY/maxresdefault.jpg",
+      "durationSeconds": 85,
+      "language": "en",
+      "captions": true,
+      "playlist": "Catalogs and Ask Wiil",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLYraapZDJgeA",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/catalogs/properties#whos-interested",
+      "consoleRoutes": [
+        "/bookings/property-inquiries"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Open Who's Interested"
+        },
+        {
+          "start": 13,
+          "title": "Read the List"
+        },
+        {
+          "start": 23,
+          "title": "Log an Inquiry"
+        },
+        {
+          "start": 42,
+          "title": "Book a Walk-In Viewing"
+        },
+        {
+          "start": 58,
+          "title": "Work an Inquiry"
+        }
+      ],
+      "questions": [
+        "How do I log a property inquiry?",
+        "How do I book a walk-in viewing?",
+        "How do I schedule a viewing for an inquiry?",
+        "How do I mark a viewing as seen?"
+      ],
+      "publishedAt": "2026-12-02T23:32:24Z"
+    },
+    {
+      "id": "21-menu-sets-and-location-prices",
+      "title": "How to Make Combos and Set Location Prices in WIIL",
+      "summary": "Make a combo on your WIIL menu, then give one location its own price.",
+      "youtubeId": "e8RBPXMtcLo",
+      "url": "https://www.youtube.com/watch?v=e8RBPXMtcLo",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/e8RBPXMtcLo",
+      "thumbnailUrl": "https://i.ytimg.com/vi/e8RBPXMtcLo/maxresdefault.jpg",
+      "durationSeconds": 85,
+      "language": "en",
+      "captions": true,
+      "playlist": "Catalogs and Ask Wiil",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLYraapZDJgeA",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/catalogs/menu#menu-sets",
+      "consoleRoutes": [
+        "/platform_services/menus-catalog"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Start a Menu Set"
+        },
+        {
+          "start": 20,
+          "title": "Add Items and a Price"
+        },
+        {
+          "start": 41,
+          "title": "Your Combo"
+        },
+        {
+          "start": 51,
+          "title": "Set a Location Price"
+        },
+        {
+          "start": 72,
+          "title": "Save Location Overrides"
+        }
+      ],
+      "questions": [
+        "How do I make a combo or meal deal?",
+        "How do I create a menu set?",
+        "How do I set a different price at one location?",
+        "How do I set location overrides for a menu item?"
+      ],
+      "publishedAt": "2026-12-02T23:32:30Z"
+    },
+    {
+      "id": "22-get-a-phone-number",
+      "title": "How to Get a Phone Number for Your Assistant in WIIL",
+      "summary": "Give your WIIL assistant a phone number, so it can answer your calls.",
+      "youtubeId": "MyRK3viLTmQ",
+      "url": "https://www.youtube.com/watch?v=MyRK3viLTmQ",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/MyRK3viLTmQ",
+      "thumbnailUrl": "https://i.ytimg.com/vi/MyRK3viLTmQ/maxresdefault.jpg",
+      "durationSeconds": 77,
+      "language": "en",
+      "captions": true,
+      "playlist": "Channels and Team",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLU8VxRB7Zylo",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/channels/phone-numbers",
+      "consoleRoutes": [
+        "/channels/phones",
+        "/phone-configurations"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Open Channels"
+        },
+        {
+          "start": 17,
+          "title": "Find a Number"
+        },
+        {
+          "start": 31,
+          "title": "Buy It"
+        },
+        {
+          "start": 44,
+          "title": "Give It to Your Assistant"
+        },
+        {
+          "start": 59,
+          "title": "See Your Number"
+        }
+      ],
+      "questions": [
+        "How do I get a phone number for my assistant?",
+        "How do I buy a phone number?",
+        "How do I give a phone number to my agent?",
+        "Where do I see which agent answers my number?"
+      ],
+      "publishedAt": "2026-12-02T23:32:49Z"
+    },
+    {
+      "id": "23-add-website-and-social-chat",
+      "title": "How to Add Chat to Your Website and Social Apps in WIIL",
+      "summary": "Let your WIIL assistant answer customers on your website, Messenger, Instagram, WhatsApp and Telegram.",
+      "youtubeId": "iC9ktnrTfDU",
+      "url": "https://www.youtube.com/watch?v=iC9ktnrTfDU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/iC9ktnrTfDU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/iC9ktnrTfDU/maxresdefault.jpg",
+      "durationSeconds": 85,
+      "language": "en",
+      "captions": true,
+      "playlist": "Channels and Team",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLU8VxRB7Zylo",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/channels/website-and-social-apps",
+      "consoleRoutes": [
+        "/channels/website",
+        "/channels/meta",
+        "/channels/telegram"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Open Channels"
+        },
+        {
+          "start": 11,
+          "title": "Your Website"
+        },
+        {
+          "start": 33,
+          "title": "Connect to Meta"
+        },
+        {
+          "start": 47,
+          "title": "Choose Your Accounts"
+        },
+        {
+          "start": 57,
+          "title": "Choose Which Agent Answers"
+        },
+        {
+          "start": 72,
+          "title": "Telegram"
+        }
+      ],
+      "questions": [
+        "Where do I find my website chat code?",
+        "How do I change my website chat channel?",
+        "How do I connect Messenger, WhatsApp or Instagram to my assistant?",
+        "How do I connect a Telegram bot?"
+      ],
+      "publishedAt": "2026-12-02T23:32:52Z"
+    },
+    {
+      "id": "24-invite-your-team",
+      "title": "How to Invite Your Team in WIIL",
+      "summary": "Invite people to your WIIL business and choose what they can do.",
+      "youtubeId": "sSBTkUzDo7c",
+      "url": "https://www.youtube.com/watch?v=sSBTkUzDo7c",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/sSBTkUzDo7c",
+      "thumbnailUrl": "https://i.ytimg.com/vi/sSBTkUzDo7c/maxresdefault.jpg",
+      "durationSeconds": 78,
+      "language": "en",
+      "captions": true,
+      "playlist": "Channels and Team",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLU8VxRB7Zylo",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/settings/team",
+      "consoleRoutes": [
+        "/business-settings/team"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Open Team"
+        },
+        {
+          "start": 13,
+          "title": "Send an Invitation"
+        },
+        {
+          "start": 45,
+          "title": "Manage Invitations"
+        },
+        {
+          "start": 56,
+          "title": "Edit a Member"
+        }
+      ],
+      "questions": [
+        "How do I invite someone to my team?",
+        "How do I resend or cancel a team invitation?",
+        "How do I change a team member's role?",
+        "Who can see the Team page?"
+      ],
+      "publishedAt": "2026-12-02T00:14:39Z"
+    },
+    {
+      "id": "25-tour-the-console",
+      "title": "A Tour of the WIIL Console",
+      "summary": "A quick tour of the WIIL web console.",
+      "youtubeId": "fPGwinvOzuw",
+      "url": "https://www.youtube.com/watch?v=fPGwinvOzuw",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/fPGwinvOzuw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/fPGwinvOzuw/maxresdefault.jpg",
+      "durationSeconds": 71,
+      "language": "en",
+      "captions": true,
+      "playlist": "Getting Started With WIIL",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLc667QudPEWw",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/getting-started/console-tour",
+      "consoleRoutes": [
+        "/home"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "The Console"
+        },
+        {
+          "start": 12,
+          "title": "Home"
+        },
+        {
+          "start": 24,
+          "title": "The Sidebar"
+        },
+        {
+          "start": 36,
+          "title": "The Header"
+        },
+        {
+          "start": 50,
+          "title": "The Account Menu"
+        },
+        {
+          "start": 60,
+          "title": "Next Steps"
+        }
+      ],
+      "questions": [
+        "How do I find my way around the WIIL console?",
+        "Why does my sidebar show different pages from another business?",
+        "How do I switch between my businesses?",
+        "Where is the account menu?"
+      ],
+      "publishedAt": "2026-12-02T00:14:56Z"
+    },
+    {
+      "id": "26-handle-kitchen-orders",
+      "title": "How to Handle Kitchen Orders in WIIL",
+      "summary": "Move your food orders from the kitchen board to the pass in WIIL.",
+      "youtubeId": "aQMcZJ4wKv8",
+      "url": "https://www.youtube.com/watch?v=aQMcZJ4wKv8",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/aQMcZJ4wKv8",
+      "thumbnailUrl": "https://i.ytimg.com/vi/aQMcZJ4wKv8/maxresdefault.jpg",
+      "durationSeconds": 78,
+      "language": "en",
+      "captions": true,
+      "playlist": "Orders and Payments",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLAeuOzZlv7Nk",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/orders/kitchen-orders",
+      "consoleRoutes": [
+        "/bookings/menu-orders"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Your Assistant's Orders"
+        },
+        {
+          "start": 10,
+          "title": "The Kitchen Board"
+        },
+        {
+          "start": 26,
+          "title": "Move It Forward"
+        },
+        {
+          "start": 46,
+          "title": "Take an Order"
+        },
+        {
+          "start": 64,
+          "title": "Payment"
+        }
+      ],
+      "questions": [
+        "Where do I see orders my assistant took?",
+        "How do I move an order to preparing, ready and complete?",
+        "How do I take a food order myself?",
+        "Where do I hear a sound for new orders?"
+      ],
+      "publishedAt": "2026-12-02T23:33:16Z"
+    },
+    {
+      "id": "27-handle-shop-orders",
+      "title": "How to Handle Shop Orders and Shipping in WIIL",
+      "summary": "Your WIIL assistant takes shop orders; here's how you ship and complete them in the web console.",
+      "youtubeId": "EVQmRLCs6og",
+      "url": "https://www.youtube.com/watch?v=EVQmRLCs6og",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/EVQmRLCs6og",
+      "thumbnailUrl": "https://i.ytimg.com/vi/EVQmRLCs6og/maxresdefault.jpg",
+      "durationSeconds": 72,
+      "language": "en",
+      "captions": true,
+      "playlist": "Orders and Payments",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLAeuOzZlv7Nk",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/orders/shop-orders",
+      "consoleRoutes": [
+        "/bookings/product-orders",
+        "/shipping-delivery"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Open Orders"
+        },
+        {
+          "start": 19,
+          "title": "Start Processing"
+        },
+        {
+          "start": 31,
+          "title": "Ship It"
+        },
+        {
+          "start": 54,
+          "title": "Complete It"
+        }
+      ],
+      "questions": [
+        "How do I handle an order my assistant took?",
+        "How do I move a shop order to Processing?",
+        "How do I buy a shipping label for an order?",
+        "How do I mark a shop order as delivered?"
+      ],
+      "publishedAt": "2026-12-02T23:33:17Z"
+    },
+    {
+      "id": "28-manage-appointments",
+      "title": "How to Manage Appointments in WIIL",
+      "summary": "See, confirm and manage the appointments your assistant books, in the WIIL web console.",
+      "youtubeId": "Yp4OxPuKK14",
+      "url": "https://www.youtube.com/watch?v=Yp4OxPuKK14",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Yp4OxPuKK14",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Yp4OxPuKK14/maxresdefault.jpg",
+      "durationSeconds": 85,
+      "language": "en",
+      "captions": true,
+      "playlist": "Bookings",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLJztyCTFm3qw",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/bookings/appointments",
+      "consoleRoutes": [
+        "/bookings/appointments"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Review Pending"
+        },
+        {
+          "start": 20,
+          "title": "Confirm It"
+        },
+        {
+          "start": 33,
+          "title": "Reschedule"
+        },
+        {
+          "start": 57,
+          "title": "Book by Hand"
+        },
+        {
+          "start": 72,
+          "title": "Next Steps"
+        }
+      ],
+      "questions": [
+        "How do I confirm an appointment my assistant booked?",
+        "How do I reschedule an appointment?",
+        "How do I book an appointment for a customer?",
+        "Where do I see my appointments calendar?"
+      ],
+      "publishedAt": "2026-12-02T23:33:39Z"
+    },
+    {
+      "id": "29-manage-table-reservations",
+      "title": "How to Manage Table Reservations in WIIL",
+      "summary": "Confirm and seat the table bookings your WIIL assistant takes, and add bookings yourself.",
+      "youtubeId": "PWQMIRjgrcE",
+      "url": "https://www.youtube.com/watch?v=PWQMIRjgrcE",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/PWQMIRjgrcE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/PWQMIRjgrcE/maxresdefault.jpg",
+      "durationSeconds": 84,
+      "language": "en",
+      "captions": true,
+      "playlist": "Bookings",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLJztyCTFm3qw",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/bookings/table-reservations",
+      "consoleRoutes": [
+        "/bookings/table-reservations",
+        "/platform_services/menus-catalog"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Your Bookings"
+        },
+        {
+          "start": 19,
+          "title": "Confirm and Seat"
+        },
+        {
+          "start": 37,
+          "title": "Pick a Table"
+        },
+        {
+          "start": 52,
+          "title": "Add a Booking"
+        },
+        {
+          "start": 72,
+          "title": "Your Tables"
+        }
+      ],
+      "questions": [
+        "Where do I see the table bookings my assistant took?",
+        "How do I confirm a table booking?",
+        "How do I seat a party at a table?",
+        "How do I add a table booking myself?"
+      ],
+      "publishedAt": "2026-12-02T23:33:53Z"
+    },
+    {
+      "id": "30-manage-room-bookings",
+      "title": "How to Manage Room Bookings in WIIL",
+      "summary": "Run the stays your WIIL assistant books, from arrival to check-out, and add stays yourself.",
+      "youtubeId": "_aQUkaLC3qI",
+      "url": "https://www.youtube.com/watch?v=_aQUkaLC3qI",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/_aQUkaLC3qI",
+      "thumbnailUrl": "https://i.ytimg.com/vi/_aQUkaLC3qI/maxresdefault.jpg",
+      "durationSeconds": 85,
+      "language": "en",
+      "captions": true,
+      "playlist": "Bookings",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLJztyCTFm3qw",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/bookings/room-and-rental-bookings#room-bookings",
+      "consoleRoutes": [
+        "/bookings/room-reservations"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Open Room Bookings"
+        },
+        {
+          "start": 21,
+          "title": "Check In and Out"
+        },
+        {
+          "start": 42,
+          "title": "Cancel or Add a Stay"
+        },
+        {
+          "start": 67,
+          "title": "Calendar and Room Settings"
+        }
+      ],
+      "questions": [
+        "Where do I see the stays my assistant booked?",
+        "How do I check a guest in and out?",
+        "How do I cancel a room booking?",
+        "How do I add a room booking myself?"
+      ],
+      "publishedAt": "2026-12-02T23:33:55Z"
+    },
+    {
+      "id": "31-manage-rental-bookings",
+      "title": "How to Manage Rental Bookings in WIIL",
+      "summary": "Hand out and take back the rentals your WIIL assistant books, cancel a rental, and book one yourself.",
+      "youtubeId": "8L0GYRwdOxU",
+      "url": "https://www.youtube.com/watch?v=8L0GYRwdOxU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/8L0GYRwdOxU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/8L0GYRwdOxU/maxresdefault.jpg",
+      "durationSeconds": 77,
+      "language": "en",
+      "captions": true,
+      "playlist": "Bookings",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLJztyCTFm3qw",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/bookings/room-and-rental-bookings#rental-bookings",
+      "consoleRoutes": [
+        "/bookings/rental-reservations"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Open Rental Bookings"
+        },
+        {
+          "start": 21,
+          "title": "Picked Up and Returned"
+        },
+        {
+          "start": 35,
+          "title": "Cancel or Add a Booking"
+        },
+        {
+          "start": 58,
+          "title": "Calendar and Rental Settings"
+        }
+      ],
+      "questions": [
+        "Where do I see the rentals my assistant booked?",
+        "How do I mark a rental as picked up and returned?",
+        "How do I cancel a rental booking?",
+        "How do I add a rental booking myself?"
+      ],
+      "publishedAt": "2026-12-02T23:36:00Z"
+    },
+    {
+      "id": "32-write-message-templates",
+      "title": "How to Write Message Templates in WIIL",
+      "summary": "Write the texts and emails your WIIL campaigns send.",
+      "youtubeId": "RzWtKSXo7c8",
+      "url": "https://www.youtube.com/watch?v=RzWtKSXo7c8",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/RzWtKSXo7c8",
+      "thumbnailUrl": "https://i.ytimg.com/vi/RzWtKSXo7c8/maxresdefault.jpg",
+      "durationSeconds": 85,
+      "language": "en",
+      "captions": true,
+      "playlist": "Campaigns",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLUjCscxg40gA",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/campaigns/message-templates",
+      "consoleRoutes": [
+        "/messaging/message-templates"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Open Message Templates"
+        },
+        {
+          "start": 11,
+          "title": "Write a Text Message"
+        },
+        {
+          "start": 33,
+          "title": "Build an Email"
+        },
+        {
+          "start": 61,
+          "title": "Your Templates"
+        }
+      ],
+      "questions": [
+        "How do I write a text message template for campaigns?",
+        "How do I add a customer's first name to a message?",
+        "How do I build an email template?",
+        "Why can't a campaign use my template?"
+      ],
+      "publishedAt": "2026-12-02T23:38:42Z"
+    },
+    {
+      "id": "33-create-a-text-or-email-campaign",
+      "title": "How to Create a Text or Email Campaign in WIIL",
+      "summary": "Text or email many customers at once with a WIIL campaign.",
+      "youtubeId": "DTcz313ECRQ",
+      "url": "https://www.youtube.com/watch?v=DTcz313ECRQ",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/DTcz313ECRQ",
+      "thumbnailUrl": "https://i.ytimg.com/vi/DTcz313ECRQ/maxresdefault.jpg",
+      "durationSeconds": 81,
+      "language": "en",
+      "captions": true,
+      "playlist": "Campaigns",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLUjCscxg40gA",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/campaigns#create-a-campaign",
+      "consoleRoutes": [
+        "/messaging/campaigns"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Start a Campaign"
+        },
+        {
+          "start": 19,
+          "title": "Choose Who Hears From You"
+        },
+        {
+          "start": 35,
+          "title": "Pick the Message and Time"
+        },
+        {
+          "start": 61,
+          "title": "Create It"
+        }
+      ],
+      "questions": [
+        "How do I text or email many customers at once?",
+        "How do I send a campaign to a customer group?",
+        "How many people can a campaign reach?",
+        "How do I schedule a text campaign for later?"
+      ],
+      "publishedAt": "2026-12-02T23:36:23Z"
+    },
+    {
+      "id": "34-create-a-call-campaign",
+      "title": "How to Create a Call Campaign in WIIL",
+      "summary": "Let your WIIL phone agent call many customers for you.",
+      "youtubeId": "iYALODisWu0",
+      "url": "https://www.youtube.com/watch?v=iYALODisWu0",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/iYALODisWu0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/iYALODisWu0/maxresdefault.jpg",
+      "durationSeconds": 83,
+      "language": "en",
+      "captions": true,
+      "playlist": "Campaigns",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLUjCscxg40gA",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/campaigns#what-wiil-says-on-a-call",
+      "consoleRoutes": [
+        "/messaging/campaigns"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Open Campaigns"
+        },
+        {
+          "start": 11,
+          "title": "Who Hears From You"
+        },
+        {
+          "start": 23,
+          "title": "What WIIL Says"
+        },
+        {
+          "start": 48,
+          "title": "When and From"
+        },
+        {
+          "start": 66,
+          "title": "Create the Campaign"
+        }
+      ],
+      "questions": [
+        "How do I set up a call campaign?",
+        "How do I tell my agent what to say on campaign calls?",
+        "Which number do campaign calls come from?",
+        "How do I schedule a campaign for later?"
+      ],
+      "publishedAt": "2026-12-02T23:36:35Z"
+    },
+    {
+      "id": "35-run-and-manage-campaigns",
+      "title": "How to Run and Manage Campaigns in WIIL",
+      "summary": "Start, follow, pause, stop and tidy up the campaigns WIIL runs for you.",
+      "youtubeId": "BpdyhxnAbOI",
+      "url": "https://www.youtube.com/watch?v=BpdyhxnAbOI",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/BpdyhxnAbOI",
+      "thumbnailUrl": "https://i.ytimg.com/vi/BpdyhxnAbOI/maxresdefault.jpg",
+      "durationSeconds": 84,
+      "language": "en",
+      "captions": true,
+      "playlist": "Campaigns",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLUjCscxg40gA",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/campaigns#run-a-campaign",
+      "consoleRoutes": [
+        "/messaging/campaigns"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "The Campaign List"
+        },
+        {
+          "start": 20,
+          "title": "Start and Follow Progress"
+        },
+        {
+          "start": 35,
+          "title": "Pause, Results and Opt-Outs"
+        },
+        {
+          "start": 56,
+          "title": "Stop, Edit and Delete"
+        }
+      ],
+      "questions": [
+        "How do I pause, resume or stop a campaign?",
+        "Where do I see how a campaign is going?",
+        "Why was a customer skipped in my campaign?",
+        "Can I edit a campaign after it starts?"
+      ],
+      "publishedAt": "2026-12-02T23:36:39Z"
+    },
+    {
+      "id": "36-use-operations-mode",
+      "title": "How to Use Operations Mode in WIIL",
+      "summary": "Your WIIL agents keep taking orders, bookings and conversations.",
+      "youtubeId": "gd6NEwGzqIg",
+      "url": "https://www.youtube.com/watch?v=gd6NEwGzqIg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/gd6NEwGzqIg",
+      "thumbnailUrl": "https://i.ytimg.com/vi/gd6NEwGzqIg/maxresdefault.jpg",
+      "durationSeconds": 81,
+      "language": "en",
+      "captions": true,
+      "playlist": "Operations Mode",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLWQ0bU4Vg1o8",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/operations/operations-mode",
+      "consoleRoutes": [
+        "/ops"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Open Operations Mode"
+        },
+        {
+          "start": 21,
+          "title": "Needs You"
+        },
+        {
+          "start": 43,
+          "title": "The Rest of Now"
+        },
+        {
+          "start": 58,
+          "title": "Switch Screens and Leave"
+        }
+      ],
+      "questions": [
+        "How do I open Operations Mode?",
+        "What does Needs You show in Operations Mode?",
+        "How do I switch screens in Operations Mode?",
+        "How do I get back to the full console from Operations Mode?"
+      ],
+      "publishedAt": "2026-12-02T23:37:00Z"
+    },
+    {
+      "id": "37-use-staff-views",
+      "title": "How to Use Staff Views in WIIL",
+      "summary": "Your WIIL agents take the orders and bookings; Now in Operations Mode shows your team what to do around them.",
+      "youtubeId": "aXt1tb0h7mA",
+      "url": "https://www.youtube.com/watch?v=aXt1tb0h7mA",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/aXt1tb0h7mA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/aXt1tb0h7mA/maxresdefault.jpg",
+      "durationSeconds": 80,
+      "language": "en",
+      "captions": true,
+      "playlist": "Operations Mode",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLWQ0bU4Vg1o8",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/operations/staff-views",
+      "consoleRoutes": [
+        "/ops"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "The Restaurant View"
+        },
+        {
+          "start": 19,
+          "title": "Run Food and Seat Guests"
+        },
+        {
+          "start": 42,
+          "title": "The Front Desk"
+        },
+        {
+          "start": 62,
+          "title": "Schedule and Your Screens"
+        }
+      ],
+      "questions": [
+        "What does Now show my restaurant staff?",
+        "How do staff mark food served or handed over?",
+        "Where does the front desk see today's bookings?",
+        "Why does Now look different for my business?"
+      ],
+      "publishedAt": "2026-12-02T23:37:13Z"
+    },
+    {
+      "id": "38-add-and-find-contacts",
+      "title": "How to Add and Find Contacts in WIIL",
+      "summary": "Contacts is your customer list in WIIL.",
+      "youtubeId": "5B-MhH4HWHw",
+      "url": "https://www.youtube.com/watch?v=5B-MhH4HWHw",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/5B-MhH4HWHw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/5B-MhH4HWHw/maxresdefault.jpg",
+      "durationSeconds": 85,
+      "language": "en",
+      "captions": true,
+      "playlist": "Contacts and Customers",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLQf-lpsfoM5Q",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/contacts",
+      "consoleRoutes": [
+        "/business/customer-management"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "The Contacts Page"
+        },
+        {
+          "start": 11,
+          "title": "Add a Contact"
+        },
+        {
+          "start": 30,
+          "title": "Find and Open a Contact"
+        },
+        {
+          "start": 49,
+          "title": "Profile, Edit and Delete"
+        },
+        {
+          "start": 71,
+          "title": "Customer Forms and Groups"
+        }
+      ],
+      "questions": [
+        "How do I add a contact?",
+        "How do I find a customer in my contacts?",
+        "Where do I see a customer's opt-outs?",
+        "How do I edit or delete a contact?"
+      ],
+      "publishedAt": "2026-12-02T23:38:28Z"
+    },
+    {
+      "id": "39-organize-contact-groups",
+      "title": "How to Organize Contact Groups in WIIL",
+      "summary": "Groups organize your WIIL contacts and hold settings for them.",
+      "youtubeId": "2Pja8jg5j6g",
+      "url": "https://www.youtube.com/watch?v=2Pja8jg5j6g",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/2Pja8jg5j6g",
+      "thumbnailUrl": "https://i.ytimg.com/vi/2Pja8jg5j6g/maxresdefault.jpg",
+      "durationSeconds": 81,
+      "language": "en",
+      "captions": true,
+      "playlist": "Contacts and Customers",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLQf-lpsfoM5Q",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/contacts#contact-groups",
+      "consoleRoutes": [
+        "/business/customer-management"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Add a Group"
+        },
+        {
+          "start": 20,
+          "title": "What the Settings Do"
+        },
+        {
+          "start": 46,
+          "title": "Add Contacts to It"
+        },
+        {
+          "start": 57,
+          "title": "Default and Inactive Groups"
+        }
+      ],
+      "questions": [
+        "How do I create a contact group?",
+        "What do contact group settings do?",
+        "How do I put a contact into a group?",
+        "How do I change the default contact group?"
+      ],
+      "publishedAt": "2026-12-02T23:37:31Z"
+    },
+    {
+      "id": "40-billing-and-credits",
+      "title": "How to Manage Billing and Credits in WIIL",
+      "summary": "WIIL runs on prepaid credits: 1,000 credits = $1.00 USD.",
+      "youtubeId": "UkPBGCF3i5g",
+      "url": "https://www.youtube.com/watch?v=UkPBGCF3i5g",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/UkPBGCF3i5g",
+      "thumbnailUrl": "https://i.ytimg.com/vi/UkPBGCF3i5g/maxresdefault.jpg",
+      "durationSeconds": 80,
+      "language": "en",
+      "captions": true,
+      "playlist": "Settings",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLcSUbao_BzJI",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/settings/billing-and-credits",
+      "consoleRoutes": [
+        "/billing/overview",
+        "/billing/credits",
+        "/billing/payments",
+        "/billing/credit-consumptions",
+        "/billing/subscription"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Open Billing"
+        },
+        {
+          "start": 13,
+          "title": "The Overview"
+        },
+        {
+          "start": 41,
+          "title": "Buy Credits"
+        },
+        {
+          "start": 57,
+          "title": "Plan, Payments and Usage"
+        }
+      ],
+      "questions": [
+        "How do I check my WIIL credit balance?",
+        "How do I set up Auto Top-Up?",
+        "How do I buy more credits?",
+        "Where do I see my plan, payments and credit usage?"
+      ],
+      "publishedAt": "2026-12-02T23:37:42Z"
+    },
+    {
+      "id": "41-set-up-taxes",
+      "title": "How to Set Up Taxes in WIIL",
+      "summary": "Tax Settings is where you list the taxes your WIIL business charges.",
+      "youtubeId": "QUT9kty3IpM",
+      "url": "https://www.youtube.com/watch?v=QUT9kty3IpM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/QUT9kty3IpM",
+      "thumbnailUrl": "https://i.ytimg.com/vi/QUT9kty3IpM/maxresdefault.jpg",
+      "durationSeconds": 83,
+      "language": "en",
+      "captions": true,
+      "playlist": "Settings",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLcSUbao_BzJI",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/settings/tax-settings",
+      "consoleRoutes": [
+        "/business-settings/tax-settings"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Open Tax Settings"
+        },
+        {
+          "start": 12,
+          "title": "Add a Tax"
+        },
+        {
+          "start": 40,
+          "title": "Finish and Save"
+        },
+        {
+          "start": 60,
+          "title": "Taxes on Items and Build With AI"
+        }
+      ],
+      "questions": [
+        "How do I add a tax in WIIL?",
+        "What do Apply to and For mean on a tax?",
+        "How do I add a tax to a menu item?",
+        "Can AI set up my taxes?"
+      ],
+      "publishedAt": "2026-12-02T23:38:25Z"
+    },
+    {
+      "id": "42-create-discounts",
+      "title": "How to Create Discounts in WIIL",
+      "summary": "Discount Settings holds your WIIL business's discounts.",
+      "youtubeId": "jf16gTMstvU",
+      "url": "https://www.youtube.com/watch?v=jf16gTMstvU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/jf16gTMstvU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/jf16gTMstvU/maxresdefault.jpg",
+      "durationSeconds": 83,
+      "language": "en",
+      "captions": true,
+      "playlist": "Settings",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLcSUbao_BzJI",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/settings/discount-settings",
+      "consoleRoutes": [
+        "/business-settings/discount-settings"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Open Discount Settings"
+        },
+        {
+          "start": 20,
+          "title": "Add a Discount"
+        },
+        {
+          "start": 35,
+          "title": "More Options"
+        },
+        {
+          "start": 50,
+          "title": "View, Edit or Turn Off"
+        },
+        {
+          "start": 64,
+          "title": "Where Discounts Show"
+        }
+      ],
+      "questions": [
+        "How do I add a discount?",
+        "Where are discount settings?",
+        "How do I turn a discount off without deleting it?",
+        "Where do discounts show on orders?"
+      ],
+      "publishedAt": "2026-12-03T23:39:02Z"
+    },
+    {
+      "id": "43-connect-business-apps",
+      "title": "How to Connect Your Business Apps to WIIL",
+      "summary": "Connect the other tools your business uses to WIIL.",
+      "youtubeId": "mVY2CAq4cmM",
+      "url": "https://www.youtube.com/watch?v=mVY2CAq4cmM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/mVY2CAq4cmM",
+      "thumbnailUrl": "https://i.ytimg.com/vi/mVY2CAq4cmM/maxresdefault.jpg",
+      "durationSeconds": 85,
+      "language": "en",
+      "captions": true,
+      "playlist": "Settings",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLcSUbao_BzJI",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/settings/connected-apps",
+      "consoleRoutes": [
+        "/connected-apps"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Open Business Apps"
+        },
+        {
+          "start": 13,
+          "title": "Connect Square"
+        },
+        {
+          "start": 26,
+          "title": "Who Owns Your Catalogs"
+        },
+        {
+          "start": 46,
+          "title": "Sync Activity and Reviews"
+        },
+        {
+          "start": 61,
+          "title": "Manage Square and Your POS"
+        }
+      ],
+      "questions": [
+        "How do I connect Square to WIIL?",
+        "Where do I find Connected Apps?",
+        "Who owns my menu when I sync with Square?",
+        "How do I review items a sync brought in?"
+      ],
+      "publishedAt": "2026-12-03T23:39:19Z"
+    },
+    {
+      "id": "44-notifications-and-security",
+      "title": "How to Set Up Notifications and Account Security in WIIL",
+      "summary": "Choose how WIIL notifies you, and protect your sign-in with a second step.",
+      "youtubeId": "Wf47rSG5Lss",
+      "url": "https://www.youtube.com/watch?v=Wf47rSG5Lss",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Wf47rSG5Lss",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Wf47rSG5Lss/maxresdefault.jpg",
+      "durationSeconds": 84,
+      "language": "en",
+      "captions": true,
+      "playlist": "Settings",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLcSUbao_BzJI",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/settings/notifications-and-security",
+      "consoleRoutes": [
+        "/notification-settings",
+        "/account-mgt/security"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Open Notifications"
+        },
+        {
+          "start": 11,
+          "title": "Create and Manage Notifications"
+        },
+        {
+          "start": 32,
+          "title": "Set Up an Authenticator App"
+        },
+        {
+          "start": 52,
+          "title": "Recovery Codes"
+        },
+        {
+          "start": 66,
+          "title": "Verify and Connected Chats"
+        }
+      ],
+      "questions": [
+        "How do I set up notifications in WIIL?",
+        "How do I turn on two-step verification?",
+        "What are recovery codes and how do I replace them?",
+        "How do I disconnect a chat from my WIIL account?"
+      ],
+      "publishedAt": "2026-12-03T23:39:18Z"
+    },
+    {
+      "id": "45-set-up-your-restaurant",
+      "title": "How to Set Up Your Restaurant in WIIL",
+      "summary": "A quick overview of setting up a restaurant or café on WIIL, so your assistant can take food orders and table bookings.",
+      "youtubeId": "d1OjA6L4x1Y",
+      "url": "https://www.youtube.com/watch?v=d1OjA6L4x1Y",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/d1OjA6L4x1Y",
+      "thumbnailUrl": "https://i.ytimg.com/vi/d1OjA6L4x1Y/maxresdefault.jpg",
+      "durationSeconds": 85,
+      "language": "en",
+      "captions": true,
+      "playlist": "WIIL for Restaurants",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLEMDGSqg3VBE",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/setup-guides/restaurant",
+      "consoleRoutes": [
+        "/platform_services/menus-catalog",
+        "/bookings/menu-orders",
+        "/bookings/table-reservations",
+        "/agent-configurations",
+        "/channels",
+        "/merchant-payments",
+        "/business-settings/info"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Services, Settings and Payments"
+        },
+        {
+          "start": 25,
+          "title": "Menu and Tables"
+        },
+        {
+          "start": 42,
+          "title": "Assistant, Channels and Team"
+        },
+        {
+          "start": 59,
+          "title": "Running the Day"
+        }
+      ],
+      "questions": [
+        "How do I set up my restaurant in WIIL?",
+        "Which services does a restaurant turn on in My Services?",
+        "How do I set up my tables for bookings?",
+        "How does my assistant take food orders and table bookings?"
+      ],
+      "publishedAt": "2026-12-03T23:39:30Z"
+    },
+    {
+      "id": "46-set-up-your-store",
+      "title": "How to Set Up Your Store in WIIL",
+      "summary": "An overview of setting up a shop on WIIL, following the Set Up Your Store guide.",
+      "youtubeId": "lc99j9wymQs",
+      "url": "https://www.youtube.com/watch?v=lc99j9wymQs",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/lc99j9wymQs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/lc99j9wymQs/maxresdefault.jpg",
+      "durationSeconds": 84,
+      "language": "en",
+      "captions": true,
+      "playlist": "WIIL for Stores",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLRUzcf3ZR0Pk",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/setup-guides/store",
+      "consoleRoutes": [
+        "/platform_services/products",
+        "/bookings/product-orders",
+        "/shipping-delivery",
+        "/merchant-payments"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Set Up Your Business"
+        },
+        {
+          "start": 28,
+          "title": "Products and Shipping"
+        },
+        {
+          "start": 43,
+          "title": "Assistant, Channels and Team"
+        },
+        {
+          "start": 55,
+          "title": "Go Live and Run the Day"
+        }
+      ],
+      "questions": [
+        "How do I set up my store in WIIL?",
+        "Which services do I turn on to sell products?",
+        "What do I need to set up before my assistant can take orders?",
+        "How do I test my store before going live?"
+      ],
+      "publishedAt": "2026-12-03T23:39:47Z"
+    },
+    {
+      "id": "47-set-up-your-salon-or-spa",
+      "title": "How to Set Up Your Salon or Spa in WIIL",
+      "summary": "Your WIIL assistant books your clients.",
+      "youtubeId": "NlLhEzXkea4",
+      "url": "https://www.youtube.com/watch?v=NlLhEzXkea4",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/NlLhEzXkea4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/NlLhEzXkea4/maxresdefault.jpg",
+      "durationSeconds": 85,
+      "language": "en",
+      "captions": true,
+      "playlist": "WIIL for Salons and Spas",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLAWUbdX0AA7s",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/setup-guides/salon",
+      "consoleRoutes": [
+        "/home",
+        "/platform_services/services",
+        "/service-providers",
+        "/merchant-payments",
+        "/business/customer-management",
+        "/agent-configurations",
+        "/channels",
+        "/business-settings/team",
+        "/bookings/appointments",
+        "/ops"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Turn On Your Services"
+        },
+        {
+          "start": 17,
+          "title": "Details and Payments"
+        },
+        {
+          "start": 27,
+          "title": "Treatments, Stylists and Forms"
+        },
+        {
+          "start": 48,
+          "title": "Assistant, Channels and Team"
+        },
+        {
+          "start": 62,
+          "title": "Run the Day"
+        }
+      ],
+      "questions": [
+        "How do I set up WIIL for my salon or spa?",
+        "How do I make WIIL say treatments and stylists?",
+        "What does a salon need to set up before going live?",
+        "How does my assistant book appointments for my salon?"
+      ],
+      "publishedAt": "2026-12-03T23:40:03Z"
+    },
+    {
+      "id": "48-set-up-your-clinic-or-practice",
+      "title": "How to Set Up Your Clinic or Practice in WIIL",
+      "summary": "Set up WIIL for a clinic, consultancy or professional practice, in the order of the setup guide.",
+      "youtubeId": "apFhK_pYuyw",
+      "url": "https://www.youtube.com/watch?v=apFhK_pYuyw",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/apFhK_pYuyw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/apFhK_pYuyw/maxresdefault.jpg",
+      "durationSeconds": 85,
+      "language": "en",
+      "captions": true,
+      "playlist": "WIIL for Clinics and Practices",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLKLliZIivpcM",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/setup-guides/clinic",
+      "consoleRoutes": [
+        "/platform_services/services",
+        "/service-providers",
+        "/business-settings/info",
+        "/business-settings/tax-settings",
+        "/merchant-payments",
+        "/business/customer-management",
+        "/agent-configurations",
+        "/channels/phones",
+        "/business-settings/team",
+        "/bookings/appointments",
+        "/ops"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Set Up Your Practice"
+        },
+        {
+          "start": 21,
+          "title": "Payments, Services and Intake"
+        },
+        {
+          "start": 51,
+          "title": "Assistant, Channels and Team"
+        },
+        {
+          "start": 69,
+          "title": "Go Live and Run the Day"
+        }
+      ],
+      "questions": [
+        "How do I set up WIIL for my clinic?",
+        "How do I set up WIIL for a consulting or professional practice?",
+        "Which services do I turn on for appointments?",
+        "How do I add intake questions before a booking?"
+      ],
+      "publishedAt": "2026-12-03T23:47:03Z"
+    },
+    {
+      "id": "49-set-up-classes-and-workshops",
+      "title": "How to Set Up Classes and Workshops in WIIL",
+      "summary": "Your WIIL assistant books your classes, workshops and lessons, and your team handles what needs a person.",
+      "youtubeId": "GvlY6o34xps",
+      "url": "https://www.youtube.com/watch?v=GvlY6o34xps",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/GvlY6o34xps",
+      "thumbnailUrl": "https://i.ytimg.com/vi/GvlY6o34xps/maxresdefault.jpg",
+      "durationSeconds": 85,
+      "language": "en",
+      "captions": true,
+      "playlist": "WIIL for Classes and Workshops",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLOaNnLRR3dJY",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/setup-guides/classes",
+      "consoleRoutes": [
+        "/platform_services/services",
+        "/bookings/appointments",
+        "/platform_services/memberships/plans",
+        "/ops"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Services and Basics"
+        },
+        {
+          "start": 24,
+          "title": "Classes and Teachers"
+        },
+        {
+          "start": 44,
+          "title": "Check-In, Passes and Channels"
+        },
+        {
+          "start": 66,
+          "title": "Run Your Class Day"
+        }
+      ],
+      "questions": [
+        "How do I set up classes and workshops in WIIL?",
+        "How do I choose between a weekly timetable, one-time events and open booking?",
+        "How do I let walk-ins check in to a class?",
+        "How do I sell class passes?"
+      ],
+      "publishedAt": "2026-12-03T23:47:17Z"
+    },
+    {
+      "id": "50-set-up-your-gym-or-studio",
+      "title": "How to Set Up Your Gym or Studio in WIIL",
+      "summary": "Your WIIL assistant takes class bookings and membership requests.",
+      "youtubeId": "tXS18RaLw0k",
+      "url": "https://www.youtube.com/watch?v=tXS18RaLw0k",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/tXS18RaLw0k",
+      "thumbnailUrl": "https://i.ytimg.com/vi/tXS18RaLw0k/maxresdefault.jpg",
+      "durationSeconds": 85,
+      "language": "en",
+      "captions": true,
+      "playlist": "WIIL for Gyms and Studios",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLZwsz5aYiF08",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/setup-guides/gym",
+      "consoleRoutes": [
+        "/platform_services/services",
+        "/service-providers",
+        "/timetable",
+        "/platform_services/memberships/plans",
+        "/platform_services/memberships/members",
+        "/ops"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Get Started"
+        },
+        {
+          "start": 29,
+          "title": "Classes and Memberships"
+        },
+        {
+          "start": 45,
+          "title": "Your Assistant"
+        },
+        {
+          "start": 58,
+          "title": "Running the Day"
+        }
+      ],
+      "questions": [
+        "How do I set up WIIL for my gym or fitness studio?",
+        "Which services do I turn on for a gym?",
+        "How do I change my business type to Fitness?",
+        "What should my gym's assistant help with?"
+      ],
+      "publishedAt": "2026-12-03T23:40:53Z"
+    },
+    {
+      "id": "51-set-up-your-hotel",
+      "title": "How to Set Up Your Hotel in WIIL",
+      "summary": "An overview of setting up WIIL for a hotel, following the hotel setup guide.",
+      "youtubeId": "jnDy27syEy0",
+      "url": "https://www.youtube.com/watch?v=jnDy27syEy0",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/jnDy27syEy0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/jnDy27syEy0/maxresdefault.jpg",
+      "durationSeconds": 85,
+      "language": "en",
+      "captions": true,
+      "playlist": "WIIL for Hotels",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLO_4jrgf9KEo",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/setup-guides/hotel",
+      "consoleRoutes": [
+        "/platform_services/reservable-assets/rooms",
+        "/bookings/room-reservations",
+        "/platform_services/menus-catalog",
+        "/merchant-payments"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Services and Business Details"
+        },
+        {
+          "start": 21,
+          "title": "Rooms and Room Service"
+        },
+        {
+          "start": 41,
+          "title": "Assistant and Channels"
+        },
+        {
+          "start": 53,
+          "title": "Team and Test Stay"
+        },
+        {
+          "start": 64,
+          "title": "Running the Day"
+        }
+      ],
+      "questions": [
+        "How do I set up my hotel in WIIL?",
+        "Which services do I turn on for a hotel?",
+        "How do guests order room service from their room?",
+        "How does my assistant book stays?"
+      ],
+      "publishedAt": "2026-12-03T23:41:05Z"
+    },
+    {
+      "id": "52-set-up-your-rental-business",
+      "title": "How to Set Up Your Rental Business in WIIL",
+      "summary": "Set up WIIL for a rental business, step by step, in the web console.",
+      "youtubeId": "g_UQ-EdWFjM",
+      "url": "https://www.youtube.com/watch?v=g_UQ-EdWFjM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/g_UQ-EdWFjM",
+      "thumbnailUrl": "https://i.ytimg.com/vi/g_UQ-EdWFjM/maxresdefault.jpg",
+      "durationSeconds": 85,
+      "language": "en",
+      "captions": true,
+      "playlist": "WIIL for Rentals",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLfbn6-eIKYxk",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/setup-guides/rental",
+      "consoleRoutes": [
+        "/platform_services/reservable-assets/rentals",
+        "/bookings/rental-reservations",
+        "/merchant-payments",
+        "/agent-configurations",
+        "/channels",
+        "/business-settings",
+        "/channel-conversations/handovers"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Your Business and Services"
+        },
+        {
+          "start": 23,
+          "title": "Add Your Rentals"
+        },
+        {
+          "start": 40,
+          "title": "Assistant, Channels and Team"
+        },
+        {
+          "start": 57,
+          "title": "Go Live and Run the Day"
+        }
+      ],
+      "questions": [
+        "How do I set up a rental business in WIIL?",
+        "Which services do I turn on for rentals?",
+        "What do I set up first for bike or equipment rentals?",
+        "How does my assistant take rental bookings?"
+      ],
+      "publishedAt": "2026-12-03T23:41:24Z"
+    },
+    {
+      "id": "53-set-up-your-real-estate-business",
+      "title": "How to Set Up Your Real Estate Business in WIIL",
+      "summary": "Your WIIL assistant answers questions about your places, notes what each person wants, and books viewings.",
+      "youtubeId": "xAFEPqpIRP4",
+      "url": "https://www.youtube.com/watch?v=xAFEPqpIRP4",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/xAFEPqpIRP4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/xAFEPqpIRP4/maxresdefault.jpg",
+      "durationSeconds": 85,
+      "language": "en",
+      "captions": true,
+      "playlist": "WIIL for Real Estate",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLOKZVZulJ7eA",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/setup-guides/real-estate",
+      "consoleRoutes": [
+        "/platform_services/property-mgt/properties",
+        "/bookings/property-inquiries",
+        "/ops/inquiries"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "What Your Assistant Does"
+        },
+        {
+          "start": 12,
+          "title": "Turn On Your Services"
+        },
+        {
+          "start": 26,
+          "title": "Add Your Listings"
+        },
+        {
+          "start": 37,
+          "title": "Viewings and Inquiries"
+        },
+        {
+          "start": 54,
+          "title": "Assistant, Channels and Team"
+        },
+        {
+          "start": 68,
+          "title": "Run the Day"
+        }
+      ],
+      "questions": [
+        "How do I set up WIIL for a real estate agency?",
+        "Which service do I turn on for property listings?",
+        "How does my assistant book property viewings?",
+        "Where do I see who asked about my listings?"
+      ],
+      "publishedAt": "2026-12-03T23:41:36Z"
+    },
+    {
+      "id": "54-set-up-your-tables",
+      "title": "How to Set Up Your Tables in WIIL",
+      "summary": "Set up your restaurant's dining tables in WIIL in about a minute, with no drawing and no dragging.",
+      "youtubeId": "YcYd-SqVwZY",
+      "url": "https://www.youtube.com/watch?v=YcYd-SqVwZY",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/YcYd-SqVwZY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/YcYd-SqVwZY/maxresdefault.jpg",
+      "durationSeconds": 84,
+      "language": "en",
+      "captions": true,
+      "playlist": "Dining In",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLEWFpIeRyPpI",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/bookings/table-reservations#set-up-your-tables",
+      "consoleRoutes": [
+        "/platform_services/menus-catalog"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Pick Your Areas"
+        },
+        {
+          "start": 24,
+          "title": "Count Your Tables"
+        },
+        {
+          "start": 42,
+          "title": "Join and Save"
+        },
+        {
+          "start": 57,
+          "title": "Your Tables"
+        }
+      ],
+      "questions": [
+        "How do I set up my dining tables in WIIL?",
+        "How do I add table areas like a patio or bar?",
+        "How do I let two tables join for a bigger party?",
+        "Do I need to draw a floor plan map?"
+      ],
+      "publishedAt": "2026-12-03T23:41:46Z"
+    },
+    {
+      "id": "55-seat-a-table",
+      "title": "How to Seat a Table in WIIL",
+      "summary": "Seat guests at your tables in WIIL and open their table tab.",
+      "youtubeId": "MPGeoDeVWV4",
+      "url": "https://www.youtube.com/watch?v=MPGeoDeVWV4",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/MPGeoDeVWV4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/MPGeoDeVWV4/maxresdefault.jpg",
+      "durationSeconds": 81,
+      "language": "en",
+      "captions": true,
+      "playlist": "Dining In",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLEWFpIeRyPpI",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/orders/kitchen-orders#seat-a-table",
+      "consoleRoutes": [
+        "/bookings/menu-orders",
+        "/bookings/table-reservations"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "The Tables Tab"
+        },
+        {
+          "start": 18,
+          "title": "Seat a Table"
+        },
+        {
+          "start": 31,
+          "title": "Seat a Walk-In"
+        },
+        {
+          "start": 48,
+          "title": "Join Tables"
+        },
+        {
+          "start": 62,
+          "title": "Open the Tab"
+        }
+      ],
+      "questions": [
+        "How do I seat a table and open its tab?",
+        "How do I seat a walk-in?",
+        "How do I join tables for a bigger party?",
+        "How do I open a seated table's tab?"
+      ],
+      "publishedAt": "2026-12-03T23:41:54Z"
+    },
+    {
+      "id": "56-work-a-table-tab",
+      "title": "How to Work a Table Tab in WIIL",
+      "summary": "Run a table's tab in WIIL, round by round.",
+      "youtubeId": "XtyhJpo1y6w",
+      "url": "https://www.youtube.com/watch?v=XtyhJpo1y6w",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/XtyhJpo1y6w",
+      "thumbnailUrl": "https://i.ytimg.com/vi/XtyhJpo1y6w/maxresdefault.jpg",
+      "durationSeconds": 85,
+      "language": "en",
+      "captions": true,
+      "playlist": "Dining In",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLEWFpIeRyPpI",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/orders/kitchen-orders#work-a-table-tab",
+      "consoleRoutes": [
+        "/bookings/menu-orders"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Open the Tab"
+        },
+        {
+          "start": 19,
+          "title": "Fire Rounds"
+        },
+        {
+          "start": 50,
+          "title": "Void or Cancel"
+        },
+        {
+          "start": 67,
+          "title": "Close the Tab"
+        }
+      ],
+      "questions": [
+        "How do I add items to a table's tab?",
+        "How do I send a round to the kitchen?",
+        "How do I void a line on a table tab?",
+        "How do I close or cancel a table tab?"
+      ],
+      "publishedAt": "2026-12-03T23:42:11Z"
+    },
+    {
+      "id": "57-let-guests-order-from-their-table",
+      "title": "How to Let Guests Order From Their Table in WIIL",
+      "summary": "Let guests scan a QR code on their table and order from your menu on their phone.",
+      "youtubeId": "0dBSWQpcjzo",
+      "url": "https://www.youtube.com/watch?v=0dBSWQpcjzo",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/0dBSWQpcjzo",
+      "thumbnailUrl": "https://i.ytimg.com/vi/0dBSWQpcjzo/maxresdefault.jpg",
+      "durationSeconds": 84,
+      "language": "en",
+      "captions": true,
+      "playlist": "Dining In",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLEWFpIeRyPpI",
+      "docsUrl": "https://docs.wiil.io/docs/user-guide/settings/order-settings#dine-in-settings",
+      "consoleRoutes": [
+        "/platform_services/menus-catalog"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Turn On Table Ordering"
+        },
+        {
+          "start": 21,
+          "title": "Guests, Kitchen and Rooms"
+        },
+        {
+          "start": 44,
+          "title": "Table QR Codes"
+        },
+        {
+          "start": 65,
+          "title": "Print and Scan"
+        }
+      ],
+      "questions": [
+        "How do guests order from a QR code on their table?",
+        "How do I turn on table QR ordering?",
+        "How do I generate and print table QR codes?",
+        "Can hotel guests order room service from a QR code?"
+      ],
+      "publishedAt": "2026-12-03T23:42:22Z"
     }
   ]
 }
